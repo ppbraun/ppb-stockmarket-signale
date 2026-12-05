@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:04:33.090785+00:00",
+  "generated_at": "2026-12-05T09:34:26.840627+00:00",
   "newsTopics": [
     {
       "topic": "Fed-Zinspolitik",
@@ -80,7 +80,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": true
@@ -115,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "15Std"
+          "age": "13Std"
         },
         "predict": {
           "active": true
@@ -185,7 +185,7 @@
         },
         "macro": {
           "active": true,
-          "age": "11Std"
+          "age": "12Std"
         },
         "predict": {
           "active": true
@@ -325,7 +325,7 @@
         },
         "macro": {
           "active": true,
-          "age": "15Std"
+          "age": "16Std"
         },
         "predict": {
           "active": true
@@ -479,48 +479,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "WELL",
-      "name": "Welltower",
-      "broker": true,
-      "market": "us",
-      "score": 1,
-      "reaction": null,
-      "priceEur": 235.27,
-      "description": "Welltower Inc. ist ein börsennotierter Real-Estate-Investment-Trust (REIT), der sich auf Gesundheitseinrichtungen, insbesondere Seniorenwohnanlagen, Einrichtungen für post-akute…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Real Estate",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
-    },
-    {
-      "tk": "DASH",
-      "name": "DoorDash",
+      "tk": "AEE",
+      "name": "Ameren",
       "broker": true,
       "market": "us",
       "score": 2,
       "reaction": null,
-      "priceEur": 158.68,
-      "description": "DoorDash Inc. ist ein US-amerikanischer On-Demand-Lieferservice, der Mahlzeiten von Restaurants an Verbraucher liefert. Die Fahrer des Lieferservices, Dasher genannt, nutzen dabei…",
+      "priceEur": 105.32,
+      "description": "Ameren ist ein US-amerikanisches Unternehmen mit Firmensitz in St. Louis im US-amerikanischen Bundesstaat Missouri. Das Unternehmen ist im Aktienindex S&P 500 gelistet.",
       "politician": null,
       "track": null,
       "sig": {
@@ -534,7 +500,7 @@
         },
         "macro": {
           "active": true,
-          "age": "8Std"
+          "age": "12Std"
         },
         "predict": {
           "active": false
@@ -543,19 +509,19 @@
           "active": false
         }
       },
-      "topic": "Consumer Discretionary",
+      "topic": "Utilities",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "CRL",
-      "name": "Charles River Laboratories",
+      "tk": "GEN",
+      "name": "Gen Digital",
       "broker": true,
       "market": "us",
       "score": 2,
       "reaction": null,
-      "priceEur": 336.53,
-      "description": "Charles River Laboratories ist ein US-amerikanisches Unternehmen, das Forschungs- und Analytikdienstleistungen für Pharmazieunternehmen und Forschungseinrichtungen anbietet.",
+      "priceEur": 29.88,
+      "description": "Gen Digital Inc. ist ein US-amerikanischer Entwickler von Sicherheitssoftware für Privatanwender. Der Hauptsitz des Unternehmens liegt in Tempe im Bundesstaat Arizona; und seit…",
       "politician": null,
       "track": null,
       "sig": {
@@ -569,7 +535,7 @@
         },
         "macro": {
           "active": true,
-          "age": "6Std"
+          "age": "14Std"
         },
         "predict": {
           "active": false
@@ -578,7 +544,42 @@
           "active": false
         }
       },
-      "topic": "Health Care",
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "RJF",
+      "name": "Raymond James Financial",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 149.65,
+      "description": "Raymond James Financial ist ein US-amerikanischer Finanzdienstleistungskonzern, der sich im Investmentbanking und der Vermögensverwaltung betätigt. Die Höhe des verwalteten…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "14Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Financials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
@@ -669,7 +670,7 @@
         },
         "macro": {
           "active": true,
-          "age": "20Std"
+          "age": "21Std"
         },
         "predict": {
           "active": false
@@ -737,7 +738,7 @@
         },
         "macro": {
           "active": true,
-          "age": "20Std"
+          "age": "21Std"
         },
         "predict": {
           "active": false
