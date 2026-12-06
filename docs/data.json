@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:04:36.540930+00:00",
+  "generated_at": "2026-12-06T16:34:19.301146+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -13,11 +13,6 @@
     },
     {
       "topic": "Energie / Öl & Gas",
-      "vol": 1,
-      "pct": 50
-    },
-    {
-      "topic": "Schifffahrt / Lieferketten",
       "vol": 1,
       "pct": 50
     },
@@ -52,6 +47,11 @@
       "pct": 0
     },
     {
+      "topic": "Schifffahrt / Lieferketten",
+      "vol": 0,
+      "pct": 0
+    },
+    {
       "topic": "Krypto-Regulierung",
       "vol": 0,
       "pct": 0
@@ -66,7 +66,7 @@
       "score": 3,
       "reaction": 6.2,
       "priceEur": 234.55,
-      "description": "Moderna, Inc. ist ein in Cambridge im US-Bundesstaat Massachusetts ansässiges Biotechnologieunternehmen, das sich auf die Entdeckung und Entwicklung von Arzneimitteln auf der…",
+      "description": "Moderna, Inc. is an American pharmaceutical and biotechnology company based in Cambridge, Massachusetts, that focuses on RNA therapeutics, primarily mRNA vaccines. These vaccines…",
       "politician": null,
       "track": null,
       "sig": {
@@ -80,7 +80,7 @@
         },
         "macro": {
           "active": true,
-          "age": "6Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -150,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "16Std"
+          "age": "17Std"
         },
         "predict": {
           "active": true
@@ -206,7 +206,7 @@
       "score": 3,
       "reaction": 0.2,
       "priceEur": 167.08,
-      "description": "Airbnb ist ein 2008 im kalifornischen Silicon Valley gegründetes US-amerikanisches Unternehmen, das unter dem gleichen Namen ein Online-Portal zur Vermittlung, Buchung und…",
+      "description": "Airbnb, Inc. is an American company operating an online marketplace for short-and-long-term homestays, experiences and services in various countries and regions. It acts as a…",
       "politician": null,
       "track": null,
       "sig": {
@@ -241,7 +241,7 @@
       "score": 3,
       "reaction": 0.5,
       "priceEur": 880.57,
-      "description": "Parker-Hannifin Corporation, originally Parker Appliance Company, is an American multinational industrial manufacturing company specializing in motion and control technologies.…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -276,7 +276,7 @@
       "score": 3,
       "reaction": 0.0,
       "priceEur": 101.81,
-      "description": "Entergy Corp. ist ein Strom- und Gasversorger aus den Vereinigten Staaten mit Sitz in New Orleans, Louisiana. Das Unternehmen ist im Aktienindex S&P 500 gelistet.",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -290,7 +290,7 @@
         },
         "macro": {
           "active": true,
-          "age": "15Std"
+          "age": "16Std"
         },
         "predict": {
           "active": true
@@ -311,7 +311,7 @@
       "score": 3,
       "reaction": 0.0,
       "priceEur": 128.52,
-      "description": "Die Nvidia Corporation ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik­prozessoren und Chipsätzen für Personal Computer, Server und…",
+      "description": "Nvidia Corporation is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on…",
       "politician": null,
       "track": null,
       "sig": {
@@ -325,7 +325,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "1Std"
         },
         "predict": {
           "active": true
@@ -416,7 +416,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 127.92,
-      "description": "Dollar General Corporation is an American chain of discount stores headquartered in Goodlettsville, Tennessee. As of January 2024, Dollar General operated 20,388 stores in the…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -479,13 +479,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "EXPE",
-      "name": "Expedia Group",
+      "tk": "HSIC",
+      "name": "Henry Schein",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 239.08,
+      "priceEur": 78.46,
       "description": null,
       "politician": null,
       "track": null,
@@ -508,19 +508,19 @@
           "active": false
         }
       },
-      "topic": "Consumer Discretionary",
+      "topic": "Health Care",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "RJF",
-      "name": "Raymond James Financial",
+      "tk": "JBHT",
+      "name": "J.B. Hunt",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 149.65,
-      "description": "Raymond James Financial, Inc. is an American multinational independent investment bank and financial services company providing financial services to individuals, corporations,…",
+      "priceEur": 219.46,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -536,25 +536,25 @@
           "active": false
         },
         "predict": {
-          "active": false
+          "active": true
         },
         "buzz": {
           "active": false
         }
       },
-      "topic": "Financials",
+      "topic": "Industrials",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "AES",
-      "name": "AES Corporation",
+      "tk": "COP",
+      "name": "ConocoPhillips",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 13.92,
-      "description": "AES Corporation ist ein US-amerikanisches Energieunternehmen mit Sitz in Arlington, Virginia. Das 1981 von Roger Sant und Dennis Bakke gegründete Unternehmen ist international…",
+      "priceEur": 127.15,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -567,7 +567,8 @@
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "22Std"
         },
         "predict": {
           "active": false
@@ -576,9 +577,11 @@
           "active": false
         }
       },
-      "topic": "Utilities",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "topic": "Energy",
+      "ethics": [
+        "Fossile Energie"
+      ],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
@@ -588,7 +591,7 @@
       "score": 2,
       "reaction": -31.5,
       "priceEur": 79.05,
-      "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -687,7 +690,7 @@
       "score": 1,
       "reaction": -40.0,
       "priceEur": 57.84,
-      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
+      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
       "sig": {
@@ -754,7 +757,7 @@
       "score": 1,
       "reaction": -7.8,
       "priceEur": 10.59,
-      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
+      "description": "Li Auto Inc. is a Chinese electric vehicle manufacturer headquartered in Beijing, with manufacturing facilities in Changzhou. Founded by Li Xiang in 2015, the company is best…",
       "politician": null,
       "track": null,
       "sig": {
@@ -821,7 +824,7 @@
       "score": 1,
       "reaction": -17.3,
       "priceEur": 96.56,
-      "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
+      "description": "NetEase, Inc. is a Chinese Internet technology company. Its businesses include video games, news aggregation, music streaming, advertising, email, and e-commerce. It was founded…",
       "politician": null,
       "track": null,
       "sig": {
