@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:34:34.093469+00:00",
+  "generated_at": "2026-12-08T16:04:53.651470+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -13,6 +13,11 @@
     },
     {
       "topic": "Energie / Öl & Gas",
+      "vol": 1,
+      "pct": 50
+    },
+    {
+      "topic": "Schifffahrt / Lieferketten",
       "vol": 1,
       "pct": 50
     },
@@ -47,11 +52,6 @@
       "pct": 0
     },
     {
-      "topic": "Schifffahrt / Lieferketten",
-      "vol": 0,
-      "pct": 0
-    },
-    {
       "topic": "Krypto-Regulierung",
       "vol": 0,
       "pct": 0
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 5.6,
-      "priceEur": 232.32,
+      "reaction": 4.8,
+      "priceEur": 230.38,
       "description": "Moderna, Inc. ist ein in Cambridge im US-Bundesstaat Massachusetts ansässiges Biotechnologieunternehmen, das sich auf die Entdeckung und Entwicklung von Arzneimitteln auf der…",
       "politician": null,
       "track": null,
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 2.8,
-      "priceEur": 170.76,
+      "reaction": 2.3,
+      "priceEur": 169.92,
       "description": "Airbnb ist ein 2008 im kalifornischen Silicon Valley gegründetes US-amerikanisches Unternehmen, das unter dem gleichen Namen ein Online-Portal zur Vermittlung, Buchung und…",
       "politician": null,
       "track": null,
@@ -115,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "6Std"
+          "age": "7Std"
         },
         "predict": {
           "active": true
@@ -134,8 +134,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -5.3,
-      "priceEur": 121.2,
+      "reaction": -6.6,
+      "priceEur": 119.52,
       "description": "Die Nvidia Corporation ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik­prozessoren und Chipsätzen für Personal Computer, Server und…",
       "politician": null,
       "track": null,
@@ -169,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -5.6,
-      "priceEur": 212.71,
+      "reaction": -5.3,
+      "priceEur": 213.3,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
@@ -204,9 +204,9 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 1.8,
-      "priceEur": 54.0,
-      "description": "PayPal [ˈpeɪˌpæl] ist ein börsennotierter Betreiber eines Online-Bezahldienstes, der zur Begleichung von Mittel- und Kleinbeträgen zum Beispiel beim Ein- und Verkauf im…",
+      "reaction": 0.9,
+      "priceEur": 53.49,
+      "description": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money…",
       "politician": null,
       "track": null,
       "sig": {
@@ -239,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -0.5,
-      "priceEur": 872.55,
+      "reaction": -0.7,
+      "priceEur": 870.57,
       "description": "Parker-Hannifin Corporation, originally Parker Appliance Company, is an American multinational industrial manufacturing company specializing in motion and control technologies.…",
       "politician": null,
       "track": null,
@@ -269,84 +269,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "AXON",
-      "name": "Axon Enterprise",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 1.9,
-      "priceEur": 357.29,
-      "description": null,
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "4T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "13Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Industrials",
-      "ethics": [
-        "Rüstung"
-      ],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "ETR",
-      "name": "Entergy",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -1.2,
-      "priceEur": 97.75,
-      "description": null,
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "4T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Utilities",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
-    },
-    {
       "tk": "WELL",
       "name": "Welltower",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.1,
-      "priceEur": 234.4,
+      "reaction": 0.2,
+      "priceEur": 234.74,
       "description": "Welltower Inc. ist ein börsennotierter Real-Estate-Investment-Trust (REIT), der sich auf Gesundheitseinrichtungen, insbesondere Seniorenwohnanlagen, Einrichtungen für post-akute…",
       "politician": null,
       "track": null,
@@ -380,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 1.6,
-      "priceEur": 314.8,
+      "reaction": 1.3,
+      "priceEur": 314.04,
       "description": "Charles River Laboratories ist ein US-amerikanisches Unternehmen, das Forschungs- und Analytikdienstleistungen für Pharmazieunternehmen und Forschungseinrichtungen anbietet.",
       "politician": null,
       "track": null,
@@ -415,8 +344,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -2.2,
-      "priceEur": 591.25,
+      "reaction": -2.6,
+      "priceEur": 588.84,
       "description": "FICO, originally Fair, Isaac and Company, is an American data analytics company based in Bozeman, Montana, focused on credit scoring services. It was founded by Bill Fair and Earl…",
       "politician": null,
       "track": null,
@@ -450,9 +379,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.5,
-      "priceEur": 121.26,
-      "description": "Ares Management Corporation ist eine US-amerikanische Investmentgesellschaft, die in den Bereichen Privatkredite, Private Equity und Immobilien tätig ist. Das Unternehmen wurde…",
+      "reaction": 0.0,
+      "priceEur": 120.64,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -485,8 +414,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 163.5,
+      "reaction": 0.2,
+      "priceEur": 163.81,
       "description": "Die Target Corporation gehört zu den größten Einzelhändlern der USA und ist nach Walmart der zweitgrößte Discounter des Landes. Das Unternehmen hat seinen Sitz in Minneapolis,…",
       "politician": null,
       "track": null,
@@ -520,7 +449,7 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
+      "reaction": 0.0,
       "priceEur": 126.23,
       "description": null,
       "politician": null,
@@ -549,14 +478,49 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "AME",
-      "name": "Ametek",
+      "tk": "ROST",
+      "name": "Ross Stores",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 181.19,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "4T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "14Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Discretionary",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "FIS",
+      "name": "Fidelity National Information Services",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 214.97,
-      "description": "AMETEK, Inc. is an American multinational conglomerate and global designer and manufacturer of electronic instruments and electromechanical devices with headquarters in the United…",
+      "priceEur": 23.27,
+      "description": "Fidelity National Information Services (FIS) ist ein amerikanisches Unternehmen, das im Umfeld von Finanzdienstleistungen unterstützende Software und die Abwicklung finanzieller…",
       "politician": null,
       "track": null,
       "sig": {
@@ -578,9 +542,44 @@
           "active": false
         }
       },
-      "topic": "Industrials",
+      "topic": "Financials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
+      "tk": "CL",
+      "name": "Colgate-Palmolive",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 91.58,
+      "description": "Colgate-Palmolive ist ein multinationaler, börsennotierter Konzern mit Stammsitz in New York City.",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "4T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "4Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Staples",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
@@ -588,8 +587,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -30.6,
-      "priceEur": 79.84,
+      "reaction": -30.8,
+      "priceEur": 79.58,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -621,8 +620,8 @@
       "broker": true,
       "market": "cn",
       "score": 3,
-      "reaction": -8.8,
-      "priceEur": 23.96,
+      "reaction": -9.0,
+      "priceEur": 23.92,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -637,7 +636,7 @@
         },
         "macro": {
           "active": true,
-          "age": "15Std"
+          "age": "16Std"
         },
         "predict": {
           "active": true
@@ -656,8 +655,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 1.6,
-      "priceEur": 81.46,
+      "reaction": 1.5,
+      "priceEur": 81.38,
       "description": null,
       "politician": null,
       "track": null,
@@ -688,8 +687,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -39.9,
-      "priceEur": 57.7,
+      "reaction": -40.2,
+      "priceEur": 57.4,
       "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
       "politician": null,
       "track": null,
@@ -720,8 +719,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -50.4,
-      "priceEur": 2.1,
+      "reaction": -50.7,
+      "priceEur": 2.09,
       "description": null,
       "politician": null,
       "track": null,
@@ -753,8 +752,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -13.3,
-      "priceEur": 9.92,
+      "reaction": -13.5,
+      "priceEur": 9.9,
       "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
@@ -787,9 +786,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -8.1,
-      "priceEur": 38.01,
-      "description": null,
+      "reaction": -8.6,
+      "priceEur": 37.79,
+      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
       "sig": {
@@ -819,8 +818,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -17.3,
-      "priceEur": 96.15,
+      "reaction": -17.5,
+      "priceEur": 95.94,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
