@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:04:45.872558+00:00",
+  "generated_at": "2026-12-08T14:34:38.512162+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 8.3,
-      "priceEur": 237.82,
+      "reaction": 6.7,
+      "priceEur": 234.33,
       "description": "Moderna, Inc. ist ein in Cambridge im US-Bundesstaat Massachusetts ansässiges Biotechnologieunternehmen, das sich auf die Entdeckung und Entwicklung von Arzneimitteln auf der…",
       "politician": null,
       "track": null,
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 2.3,
-      "priceEur": 169.52,
+      "reaction": 2.0,
+      "priceEur": 169.17,
       "description": "Airbnb ist ein 2008 im kalifornischen Silicon Valley gegründetes US-amerikanisches Unternehmen, das unter dem gleichen Namen ein Online-Portal zur Vermittlung, Buchung und…",
       "politician": null,
       "track": null,
@@ -134,8 +134,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -5.7,
-      "priceEur": 120.45,
+      "reaction": -5.3,
+      "priceEur": 121.05,
       "description": "Die Nvidia Corporation ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik­prozessoren und Chipsätzen für Personal Computer, Server und…",
       "politician": null,
       "track": null,
@@ -169,9 +169,44 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -2.2,
-      "priceEur": 219.93,
+      "reaction": -2.5,
+      "priceEur": 219.16,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "4T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "2Std"
+        },
+        "predict": {
+          "active": true
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+    },
+    {
+      "tk": "PYPL",
+      "name": "PayPal",
+      "broker": true,
+      "market": "us",
+      "score": 3,
+      "reaction": 0.5,
+      "priceEur": 53.17,
+      "description": "PayPal [ˈpeɪˌpæl] ist ein börsennotierter Betreiber eines Online-Bezahldienstes, der zur Begleichung von Mittel- und Kleinbeträgen zum Beispiel beim Ein- und Verkauf im…",
       "politician": null,
       "track": null,
       "sig": {
@@ -194,41 +229,6 @@
           "active": false
         }
       },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "PYPL",
-      "name": "PayPal",
-      "broker": true,
-      "market": "us",
-      "score": 3,
-      "reaction": 0.6,
-      "priceEur": 53.24,
-      "description": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "4T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "5Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
       "topic": "Financials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
@@ -239,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -0.3,
-      "priceEur": 872.58,
+      "reaction": 0.3,
+      "priceEur": 878.21,
       "description": "Parker-Hannifin Corporation, originally Parker Appliance Company, is an American multinational industrial manufacturing company specializing in motion and control technologies.…",
       "politician": null,
       "track": null,
@@ -269,48 +269,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "ANET",
-      "name": "Arista Networks",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 175.98,
-      "description": "Arista Networks ist ein US-amerikanischer Netzwerktechnik-Hersteller. Er wurde 2004 durch Andreas von Bechtolsheim und David Cheriton gegründet und ging 2014 an die NYSE. Die…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "12Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "TGT",
       "name": "Target Corporation",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 164.47,
+      "reaction": -0.2,
+      "priceEur": 164.12,
       "description": "Die Target Corporation gehört zu den größten Einzelhändlern der USA und ist nach Walmart der zweitgrößte Discounter des Landes. Das Unternehmen hat seinen Sitz in Minneapolis,…",
       "politician": null,
       "track": null,
@@ -325,7 +290,7 @@
         },
         "macro": {
           "active": true,
-          "age": "11Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -344,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 212.82,
+      "reaction": 0.1,
+      "priceEur": 213.08,
       "description": "J.B. Hunt Transport Services, Inc. is an American transportation and logistics company based in Lowell, Arkansas. It was founded by Johnnie Bryan Hunt and Johnelle Hunt in…",
       "politician": null,
       "track": null,
@@ -378,8 +343,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 44.84,
+      "reaction": -1.4,
+      "priceEur": 44.23,
       "description": "Die Verizon Communications Inc. [və.ˈɹaɪ.zən], oder kurz Verizon, ist ein US-amerikanischer Telekommunikationskonzern mit Hauptsitz in New York City. Mit dem Tochterunternehmen…",
       "politician": null,
       "track": null,
@@ -394,7 +359,7 @@
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "1Std"
         },
         "predict": {
           "active": false
@@ -413,8 +378,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 85.45,
+      "reaction": 1.0,
+      "priceEur": 86.33,
       "description": "KKR & Co. Inc. mit Sitz in New York City ist eine börsennotierte Beteiligungsgesellschaft. Gegründet wurde KKR 1976 von Jerome Kohlberg, Jr., Henry Kravis und George R. Roberts.",
       "politician": null,
       "track": null,
@@ -429,7 +394,7 @@
         },
         "macro": {
           "active": true,
-          "age": "18Std"
+          "age": "19Std"
         },
         "predict": {
           "active": false
@@ -448,8 +413,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 350.18,
+      "reaction": 1.4,
+      "priceEur": 354.95,
       "description": "Axon Enterprise, Inc. ist unter anderem der Hersteller der Elektroschockpistole Taser, sowie auch von sogenannten Bodycams unter dem Markennamen Axon. Das Unternehmen hat seinen…",
       "politician": null,
       "track": null,
@@ -485,8 +450,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 98.79,
+      "reaction": -0.7,
+      "priceEur": 98.14,
       "description": "Entergy Corp. ist ein Strom- und Gasversorger aus den Vereinigten Staaten mit Sitz in New Orleans, Louisiana. Das Unternehmen ist im Aktienindex S&P 500 gelistet.",
       "politician": null,
       "track": null,
@@ -514,14 +479,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "HST",
-      "name": "Host Hotels & Resorts",
+      "tk": "WELL",
+      "name": "Welltower",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 23.79,
-      "description": "Host Hotels & Resorts ist eine amerikanische Immobiliengesellschaft (REIT) mit Sitz in Bethesda, im US-Bundesstaat Maryland, die sich auf Erwerb und Besitz von Luxushotels…",
+      "priceEur": 233.77,
+      "description": "Welltower Inc. ist ein börsennotierter Real-Estate-Investment-Trust (REIT), der sich auf Gesundheitseinrichtungen, insbesondere Seniorenwohnanlagen, Einrichtungen für post-akute…",
       "politician": null,
       "track": null,
       "sig": {
@@ -534,7 +499,8 @@
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "1T"
         },
         "predict": {
           "active": false
@@ -545,17 +511,17 @@
       },
       "topic": "Real Estate",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "CF",
-      "name": "CF Industries",
+      "tk": "CRL",
+      "name": "Charles River Laboratories",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 108.39,
-      "description": "CF Industries ist ein Hersteller und Vertreiber von Düngemitteln mit Sitz in Deerfield bei Chicago. Das Unternehmen ist eine Tochter von CF Industries Holdings und produziert…",
+      "priceEur": 309.42,
+      "description": "Charles River Laboratories ist ein US-amerikanisches Unternehmen, das Forschungs- und Analytikdienstleistungen für Pharmazieunternehmen und Forschungseinrichtungen anbietet.",
       "politician": null,
       "track": null,
       "sig": {
@@ -568,7 +534,8 @@
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -577,9 +544,44 @@
           "active": false
         }
       },
-      "topic": "Materials",
+      "topic": "Health Care",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "FICO",
+      "name": "Fair Isaac",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 603.62,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "4T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "2Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
@@ -587,8 +589,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -30.7,
-      "priceEur": 79.56,
+      "reaction": -29.8,
+      "priceEur": 80.58,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -601,7 +603,7 @@
         },
         "macro": {
           "active": true,
-          "age": "9Std"
+          "age": "5Std"
         },
         "predict": {
           "active": true
@@ -620,8 +622,8 @@
       "broker": true,
       "market": "cn",
       "score": 3,
-      "reaction": -9.1,
-      "priceEur": 23.85,
+      "reaction": -8.4,
+      "priceEur": 24.03,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -655,8 +657,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -0.3,
-      "priceEur": 79.78,
+      "reaction": 0.9,
+      "priceEur": 80.77,
       "description": null,
       "politician": null,
       "track": null,
@@ -687,9 +689,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -38.7,
-      "priceEur": 58.74,
-      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
+      "reaction": -39.3,
+      "priceEur": 58.13,
+      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
       "sig": {
@@ -719,8 +721,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -48.5,
-      "priceEur": 2.18,
+      "reaction": -49.9,
+      "priceEur": 2.12,
       "description": null,
       "politician": null,
       "track": null,
@@ -752,8 +754,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -7.9,
-      "priceEur": 10.52,
+      "reaction": -11.7,
+      "priceEur": 10.09,
       "description": null,
       "politician": null,
       "track": null,
@@ -786,9 +788,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -5.9,
-      "priceEur": 38.83,
-      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
+      "reaction": -7.4,
+      "priceEur": 38.23,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -818,8 +820,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -17.0,
-      "priceEur": 96.25,
+      "reaction": -16.3,
+      "priceEur": 97.07,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
