@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:04:49.400072+00:00",
+  "generated_at": "2026-12-09T15:34:36.397511+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -7,12 +7,12 @@
       "pct": 100
     },
     {
-      "topic": "Energie / Öl & Gas",
-      "vol": 3,
-      "pct": 75
+      "topic": "Fed-Zinspolitik",
+      "vol": 2,
+      "pct": 50
     },
     {
-      "topic": "Fed-Zinspolitik",
+      "topic": "Energie / Öl & Gas",
       "vol": 2,
       "pct": 50
     },
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 12.1,
-      "priceEur": 245.76,
+      "reaction": 9.5,
+      "priceEur": 240.17,
       "description": "Moderna, Inc. ist ein in Cambridge im US-Bundesstaat Massachusetts ansässiges Biotechnologieunternehmen, das sich auf die Entdeckung und Entwicklung von Arzneimitteln auf der…",
       "politician": null,
       "track": null,
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 4.7,
-      "priceEur": 173.3,
+      "reaction": 4.8,
+      "priceEur": 173.46,
       "description": "Airbnb ist ein 2008 im kalifornischen Silicon Valley gegründetes US-amerikanisches Unternehmen, das unter dem gleichen Namen ein Online-Portal zur Vermittlung, Buchung und…",
       "politician": null,
       "track": null,
@@ -115,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "4Std"
         },
         "predict": {
           "active": true
@@ -134,8 +134,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -4.8,
-      "priceEur": 121.44,
+      "reaction": -5.2,
+      "priceEur": 120.91,
       "description": "Die Nvidia Corporation ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik­prozessoren und Chipsätzen für Personal Computer, Server und…",
       "politician": null,
       "track": null,
@@ -150,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": true
@@ -169,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -4.0,
-      "priceEur": 215.46,
+      "reaction": -1.2,
+      "priceEur": 221.91,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
@@ -185,7 +185,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "4Std"
         },
         "predict": {
           "active": true
@@ -204,8 +204,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 1.3,
-      "priceEur": 53.55,
+      "reaction": -0.0,
+      "priceEur": 52.85,
       "description": "PayPal [ˈpeɪˌpæl] ist ein börsennotierter Betreiber eines Online-Bezahldienstes, der zur Begleichung von Mittel- und Kleinbeträgen zum Beispiel beim Ein- und Verkauf im…",
       "politician": null,
       "track": null,
@@ -239,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 0.6,
-      "priceEur": 879.46,
+      "reaction": 0.7,
+      "priceEur": 880.42,
       "description": "Parker-Hannifin Corporation, originally Parker Appliance Company, is an American multinational industrial manufacturing company specializing in motion and control technologies.…",
       "politician": null,
       "track": null,
@@ -255,7 +255,7 @@
         },
         "macro": {
           "active": true,
-          "age": "9Std"
+          "age": "10Std"
         },
         "predict": {
           "active": true
@@ -269,118 +269,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "VZ",
-      "name": "Verizon",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -1.6,
-      "priceEur": 44.35,
-      "description": "Die Verizon Communications Inc. [və.ˈɹaɪ.zən], oder kurz Verizon, ist ein US-amerikanischer Telekommunikationskonzern mit Hauptsitz in New York City. Mit dem Tochterunternehmen…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "1Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Communication Services",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "ROST",
-      "name": "Ross Stores",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -0.7,
-      "priceEur": 177.65,
-      "description": "Ross Stores Inc., welches unter dem Markennamen Ross Dress for Less firmiert, ist eine US-amerikanische Kette von Discountern mit Hauptsitz in Dublin (Kalifornien). 2018 betreibt…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "21Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Discretionary",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "SRE",
-      "name": "Sempra",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.3,
-      "priceEur": 74.52,
-      "description": "Sempra is a North American public utility holding company based in San Diego, California. The company is one of the largest utility holding companies in the United States, with…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "23Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Utilities",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "RKT",
       "name": "Rocket Companies",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.7,
-      "priceEur": 14.18,
+      "reaction": -0.5,
+      "priceEur": 14.0,
       "description": "Rocket Companies, Inc., is an American fintech and homeownership services company. Founded by Dan Gilbert and based in Downtown Detroit, Michigan, the company is one of the…",
       "politician": null,
       "track": null,
@@ -395,7 +290,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -414,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 1.0,
-      "priceEur": 109.19,
+      "reaction": -0.0,
+      "priceEur": 108.09,
       "description": "CF Industries ist ein Hersteller und Vertreiber von Düngemitteln mit Sitz in Deerfield bei Chicago. Das Unternehmen ist eine Tochter von CF Industries Holdings und produziert…",
       "politician": null,
       "track": null,
@@ -448,8 +343,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.4,
-      "priceEur": 285.25,
+      "reaction": -0.1,
+      "priceEur": 283.75,
       "description": "Ecolab Inc. ist ein weltweit führender Anbieter von Produkten und Dienstleistungen im Bereich der industriellen Reinigung und Hygiene für Hotels, Restaurants, Brauereien,…",
       "politician": null,
       "track": null,
@@ -483,8 +378,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 611.15,
+      "reaction": 0.4,
+      "priceEur": 613.7,
       "description": "Teledyne Technologies ist ein börsennotierter US-amerikanischer Mischkonzern mit Sitz in Thousand Oaks, Kalifornien.",
       "politician": null,
       "track": null,
@@ -518,8 +413,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 159.98,
+      "reaction": -0.0,
+      "priceEur": 159.97,
       "description": "DoorDash Inc. ist ein US-amerikanischer On-Demand-Lieferservice, der Mahlzeiten von Restaurants an Verbraucher liefert. Die Fahrer des Lieferservices, Dasher genannt, nutzen dabei…",
       "politician": null,
       "track": null,
@@ -553,8 +448,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 104.17,
+      "reaction": 0.2,
+      "priceEur": 104.4,
       "description": "Newmont Corporation is an American gold mining company based in Denver, Colorado. It is the world's largest gold mining corporation. Incorporated in 1921, it holds ownership of…",
       "politician": null,
       "track": null,
@@ -583,13 +478,117 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
+      "tk": "DG",
+      "name": "Dollar General",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 123.62,
+      "description": "Dollar General ist eine US-amerikanische Warenhauskette mit Sitz in Goodlettsville, Tennessee, die Anfang 2023 über 170.000 Mitarbeiter in 19.104 Filialen beschäftigte. Gegründet…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "5T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "19Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Staples",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "MSI",
+      "name": "Motorola Solutions",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 511.16,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "5T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "6Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "RJF",
+      "name": "Raymond James Financial",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 147.66,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "2T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Financials",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
       "tk": "BABA",
       "name": "Alibaba Group Holding",
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 0.9,
-      "priceEur": 80.67,
+      "reaction": 0.6,
+      "priceEur": 80.42,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -602,7 +601,7 @@
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "8Std"
         },
         "predict": {
           "active": true
@@ -621,8 +620,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -6.8,
-      "priceEur": 24.41,
+      "reaction": -7.3,
+      "priceEur": 24.29,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -656,8 +655,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 4.1,
-      "priceEur": 83.17,
+      "reaction": 2.7,
+      "priceEur": 82.05,
       "description": null,
       "politician": null,
       "track": null,
@@ -688,8 +687,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -38.1,
-      "priceEur": 59.21,
+      "reaction": -38.3,
+      "priceEur": 59.01,
       "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
       "politician": null,
       "track": null,
@@ -721,8 +720,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -49.0,
-      "priceEur": 2.16,
+      "reaction": -49.3,
+      "priceEur": 2.14,
       "description": null,
       "politician": null,
       "track": null,
@@ -754,8 +753,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -13.6,
-      "priceEur": 9.85,
+      "reaction": -14.3,
+      "priceEur": 9.78,
       "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
@@ -789,9 +788,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -6.4,
-      "priceEur": 38.58,
-      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
+      "reaction": -6.6,
+      "priceEur": 38.51,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -803,7 +802,7 @@
         },
         "macro": {
           "active": true,
-          "age": "14Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -822,8 +821,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -15.6,
-      "priceEur": 97.78,
+      "reaction": -16.1,
+      "priceEur": 97.27,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
