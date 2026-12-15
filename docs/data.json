@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:04:46.634198+00:00",
+  "generated_at": "2026-12-15T14:34:26.358818+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -18,11 +18,6 @@
     },
     {
       "topic": "KI-Infrastruktur",
-      "vol": 1,
-      "pct": 17
-    },
-    {
-      "topic": "Halbleiter / Chips",
       "vol": 1,
       "pct": 17
     },
@@ -47,6 +42,11 @@
       "pct": 0
     },
     {
+      "topic": "Halbleiter / Chips",
+      "vol": 0,
+      "pct": 0
+    },
+    {
       "topic": "Gesundheit / FDA-Zulassungen",
       "vol": 0,
       "pct": 0
@@ -59,83 +59,13 @@
   ],
   "tickers": [
     {
-      "tk": "SKYD",
-      "name": "Skydance",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 7.2,
-      "description": "Skydance Corporation ist eine US-amerikanische multinationale Mediengruppe mit Hauptsitz in New York City. Das Unternehmen entstand 2019 durch den Zusammenschluss von Viacom und…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "19Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Communication Services",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "TMUS",
-      "name": "T-Mobile US",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 146.63,
-      "description": "Die T-Mobile US Inc. ist einer der größten Mobilfunkanbieter in den Vereinigten Staaten von Amerika im Wettbewerb stehend mit AT&T Wireless und Verizon Wireless. Die Deutsche…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "1Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Communication Services",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "T",
       "name": "AT&T",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 20.97,
+      "reaction": -0.1,
+      "priceEur": 20.96,
       "description": "Die AT&T Inc. [ˌeɪtiːənˈtiː] ist ein nordamerikanischer Telekommunikationskonzern. AT&T stellt neben Telefon-, Daten- und Videotelekommunikation auch Mobilfunk und…",
       "politician": null,
       "track": null,
@@ -169,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 153.35,
+      "reaction": 1.2,
+      "priceEur": 155.18,
       "description": "NetApp, Inc. is an American data infrastructure company based in San Jose, California. It provides unified data storage, integrated data services, and cloud operations (CloudOps)…",
       "politician": null,
       "track": null,
@@ -185,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "4Std"
         },
         "predict": {
           "active": false
@@ -204,9 +134,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 277.67,
-      "description": null,
+      "reaction": 3.1,
+      "priceEur": 286.31,
+      "description": "Dell Technologies Inc. ist ein US-amerikanischer Hersteller von Computern und Speichersystemen. Das Unternehmen hat seinen Hauptsitz in Round Rock, Texas.",
       "politician": null,
       "track": null,
       "sig": {
@@ -220,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -239,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 110.67,
+      "reaction": 0.7,
+      "priceEur": 111.47,
       "description": "Cisco Systems, Inc., doing business as Cisco, is an American multinational technology conglomerate corporation that develops, manufactures, and sells hardware, software,…",
       "politician": null,
       "track": null,
@@ -255,7 +185,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -274,9 +204,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 109.27,
-      "description": "Mid-America Apartment Communities, Inc. (MAA) is a publicly traded real estate investment trust based in Memphis, Tennessee that invests in apartments in the Southeastern United…",
+      "reaction": 0.4,
+      "priceEur": 109.72,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -309,9 +239,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 104.32,
-      "description": "Aflac Incorporated ist ein US-amerikanisches Versicherungsunternehmen mit Sitz in Columbus, Georgia. Aflac ist im S&P 500 gelistet und hat einen Börsenwert von 24 Milliarden…",
+      "reaction": -0.4,
+      "priceEur": 103.94,
+      "description": "Aflac Incorporated is an American insurance company and is the largest provider of supplemental insurance in the United States. It was founded in 1955 and is based in Columbus,…",
       "politician": null,
       "track": null,
       "sig": {
@@ -344,8 +274,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 11.93,
+      "reaction": -0.2,
+      "priceEur": 11.91,
       "description": "Die Huntington Bancshares Incorporated ist ein US-amerikanisches Finanzdienstleistungsunternehmen mit Hauptsitz in Columbus im Bundesstaat Ohio. Das Unternehmen ist die…",
       "politician": null,
       "track": null,
@@ -379,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 175.96,
+      "reaction": 1.8,
+      "priceEur": 179.05,
       "description": "Arista Networks ist ein US-amerikanischer Netzwerktechnik-Hersteller. Er wurde 2004 durch Andreas von Bechtolsheim und David Cheriton gegründet und ging 2014 an die NYSE. Die…",
       "politician": null,
       "track": null,
@@ -414,9 +344,44 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 101.1,
+      "reaction": -0.2,
+      "priceEur": 100.85,
       "description": "Akamai Technologies mit Sitz in Cambridge (Massachusetts) ist ein börsennotierter US-amerikanischer Internetdienstleister. Das Unternehmen wurde 1998 gegründet und begann seine…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "2Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "PANW",
+      "name": "Palo Alto Networks",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": -1.5,
+      "priceEur": 393.91,
+      "description": "Palo Alto Networks, Inc. is an American multinational cybersecurity company with headquarters in Santa Clara, California. The core product is a platform that includes advanced…",
       "politician": null,
       "track": null,
       "sig": {
@@ -444,13 +409,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "PANW",
-      "name": "Palo Alto Networks",
+      "tk": "DXCM",
+      "name": "Dexcom",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 399.97,
+      "reaction": -0.9,
+      "priceEur": 71.45,
       "description": null,
       "politician": null,
       "track": null,
@@ -474,19 +439,19 @@
           "active": false
         }
       },
-      "topic": "Information Technology",
+      "topic": "Health Care",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "DXCM",
-      "name": "Dexcom",
+      "tk": "OKTA",
+      "name": "Okta, Inc.",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 72.1,
-      "description": "Dexcom, Inc. is an American multinational healthcare company that develops, manufactures, produces and distributes a line of continuous glucose monitoring (CGM) systems for…",
+      "reaction": -0.2,
+      "priceEur": 182.26,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -500,7 +465,7 @@
         },
         "macro": {
           "active": true,
-          "age": "21Std"
+          "age": "1Std"
         },
         "predict": {
           "active": false
@@ -509,18 +474,52 @@
           "active": false
         }
       },
-      "topic": "Health Care",
+      "topic": "Information Technology",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "CFG",
-      "name": "Citizens Financial Group",
+      "tk": "FTV",
+      "name": "Fortive",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 50.0,
+      "priceEur": 58.68,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Industrials",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
+      "tk": "AIZ",
+      "name": "Assurant",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 278.39,
       "description": null,
       "politician": null,
       "track": null,
@@ -548,14 +547,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "OKTA",
-      "name": "Okta, Inc.",
+      "tk": "HOOD",
+      "name": "Robinhood Markets",
       "broker": true,
       "market": "us",
       "score": 2,
       "reaction": null,
-      "priceEur": 182.57,
-      "description": "Okta, Inc. is an American identity and access management company based in San Francisco. It provides cloud software that helps companies manage and secure user authentication into…",
+      "priceEur": 62.52,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -569,7 +568,7 @@
         },
         "macro": {
           "active": true,
-          "age": "17Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -578,7 +577,7 @@
           "active": false
         }
       },
-      "topic": "Information Technology",
+      "topic": "Financials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
@@ -588,8 +587,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 79.37,
+      "reaction": -0.1,
+      "priceEur": 79.26,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -602,7 +601,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -621,8 +620,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.0,
-      "priceEur": 24.92,
+      "reaction": 0.3,
+      "priceEur": 25.0,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -654,8 +653,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 0.0,
-      "priceEur": 80.04,
+      "reaction": 0.5,
+      "priceEur": 80.41,
       "description": null,
       "politician": null,
       "track": null,
@@ -686,8 +685,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.0,
-      "priceEur": 59.52,
+      "reaction": -0.2,
+      "priceEur": 59.4,
       "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
@@ -718,8 +717,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.0,
-      "priceEur": 2.57,
+      "reaction": -4.0,
+      "priceEur": 2.46,
       "description": null,
       "politician": null,
       "track": null,
@@ -732,7 +731,7 @@
         },
         "macro": {
           "active": true,
-          "age": "18Std"
+          "age": "19Std"
         },
         "predict": {
           "active": false
@@ -751,8 +750,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 11.11,
+      "reaction": -1.0,
+      "priceEur": 11.0,
       "description": null,
       "politician": null,
       "track": null,
@@ -767,7 +766,7 @@
         },
         "macro": {
           "active": true,
-          "age": "23Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -786,9 +785,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.0,
-      "priceEur": 40.4,
-      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
+      "reaction": 0.5,
+      "priceEur": 40.6,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -800,7 +799,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -819,8 +818,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 0.0,
-      "priceEur": 100.98,
+      "reaction": 0.4,
+      "priceEur": 101.36,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
