@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:04:54.897740+00:00",
+  "generated_at": "2026-12-15T12:34:27.792707+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -27,6 +27,11 @@
       "pct": 17
     },
     {
+      "topic": "Schifffahrt / Lieferketten",
+      "vol": 1,
+      "pct": 17
+    },
+    {
       "topic": "Zölle / Handelskonflikt",
       "vol": 0,
       "pct": 0
@@ -47,52 +52,12 @@
       "pct": 0
     },
     {
-      "topic": "Schifffahrt / Lieferketten",
-      "vol": 0,
-      "pct": 0
-    },
-    {
       "topic": "Krypto-Regulierung",
       "vol": 0,
       "pct": 0
     }
   ],
   "tickers": [
-    {
-      "tk": "HBAN",
-      "name": "Huntington Bancshares",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 11.93,
-      "description": "Die Huntington Bancshares Incorporated ist ein US-amerikanisches Finanzdienstleistungsunternehmen mit Hauptsitz in Columbus im Bundesstaat Ohio. Das Unternehmen ist die…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "12Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Financials",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
     {
       "tk": "DXCM",
       "name": "Dexcom",
@@ -150,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "19Std"
+          "age": "20Std"
         },
         "predict": {
           "active": false
@@ -185,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "22Std"
+          "age": "23Std"
         },
         "predict": {
           "active": false
@@ -206,7 +171,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 380.72,
-      "description": null,
+      "description": "Marriott International, Inc. ist ein börsennotiertes US-amerikanisches Hotelunternehmen mit Sitz in Bethesda, Maryland, das mehrere Hotelketten betreibt, konzessioniert und…",
       "politician": null,
       "track": null,
       "sig": {
@@ -346,7 +311,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 20.97,
-      "description": "Die AT&T Inc. [ˌeɪtiːənˈtiː] ist ein nordamerikanischer Telekommunikationskonzern. AT&T stellt neben Telefon-, Daten- und Videotelekommunikation auch Mobilfunk und…",
+      "description": "AT&T Inc., an abbreviation of its predecessor's original name, the American Telephone and Telegraph Company, is an American multinational telecommunications holding company…",
       "politician": null,
       "track": null,
       "sig": {
@@ -395,7 +360,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -451,7 +416,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 110.67,
-      "description": "Cisco Systems, Inc., doing business as Cisco, is an American multinational technology conglomerate corporation that develops, manufactures, and sells hardware, software,…",
+      "description": "Cisco Systems, Inc. ist ein US-amerikanisches Unternehmen aus der Telekommunikationsbranche. Bekannt ist es vor allem für seine Router und Switches, die von einem wesentlichen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -465,7 +430,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -484,7 +449,7 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
+      "reaction": 0.0,
       "priceEur": 109.27,
       "description": "Mid-America Apartment Communities, Inc. (MAA) is a publicly traded real estate investment trust based in Memphis, Tennessee that invests in apartments in the Southeastern United…",
       "politician": null,
@@ -514,13 +479,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "HSY",
-      "name": "Hershey Company (The)",
+      "tk": "CDNS",
+      "name": "Cadence Design Systems",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 165.79,
+      "priceEur": 284.3,
       "description": null,
       "politician": null,
       "track": null,
@@ -543,19 +508,54 @@
           "active": false
         }
       },
-      "topic": "Consumer Staples",
+      "topic": "Information Technology",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "SW",
-      "name": "Smurfit Westrock",
+      "tk": "AFL",
+      "name": "Aflac",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 104.32,
+      "description": "Aflac Incorporated is an American insurance company and is the largest provider of supplemental insurance in the United States. It was founded in 1955 and is based in Columbus,…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "16Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Financials",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "DE",
+      "name": "Deere & Company",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 35.74,
-      "description": "Smurfit Westrock plc ist ein irisch-amerikanisches Unternehmen der Verpackungsindustrie, das am 5. Juli 2024 aus den Zusammenschluss der beiden vorherigen Unternehmen Smurfit…",
+      "priceEur": 582.22,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -577,7 +577,7 @@
           "active": false
         }
       },
-      "topic": "Materials",
+      "topic": "Industrials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
@@ -601,7 +601,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1T"
+          "age": "1Std"
         },
         "predict": {
           "active": true
@@ -731,7 +731,7 @@
         },
         "macro": {
           "active": true,
-          "age": "16Std"
+          "age": "17Std"
         },
         "predict": {
           "active": false
@@ -752,7 +752,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 11.11,
-      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
