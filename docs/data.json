@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:34:28.047067+00:00",
+  "generated_at": "2026-12-20T18:05:02.174319+00:00",
   "newsTopics": [
     {
       "topic": "Fed-Zinspolitik",
@@ -150,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -197,41 +197,6 @@
       "topic": "Information Technology",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "STLD",
-      "name": "Steel Dynamics",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 199.93,
-      "description": "Steel Dynamics (SDI) ist ein amerikanischer Stahlhersteller mit Sitz in Fort Wayne, Indiana. Der Stahl wird ausschließlich in Elektrostahlwerken erzeugt.",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "2T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "2T"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Materials",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "PSX",
@@ -362,7 +327,7 @@
         },
         "macro": {
           "active": true,
-          "age": "19Std"
+          "age": "11Std"
         },
         "predict": {
           "active": false
@@ -431,7 +396,7 @@
         },
         "macro": {
           "active": true,
-          "age": "4Std"
+          "age": "5Std"
         },
         "predict": {
           "active": false
@@ -466,7 +431,7 @@
         },
         "macro": {
           "active": true,
-          "age": "5Std"
+          "age": "6Std"
         },
         "predict": {
           "active": false
@@ -485,9 +450,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
+      "reaction": 0.0,
       "priceEur": 17.11,
-      "description": null,
+      "description": "Hormel Foods ist ein US-amerikanischer Nahrungsmittelhersteller aus Austin (Minnesota). Vor allem bekannt ist Hormel als Produzent von Frühstücksfleisch der Marke Spam. Neben der…",
       "politician": null,
       "track": null,
       "sig": {
@@ -515,14 +480,49 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "SRE",
-      "name": "Sempra",
+      "tk": "DLR",
+      "name": "Digital Realty",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 161.48,
+      "description": "Digital Realty ist ein US-amerikanisches Unternehmen mit Sitz in Austin, das sich auf den Betrieb von Rechenzentren und das Bereitstellen von Interconnection-Services…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "2T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "3Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Real Estate",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "ON",
+      "name": "ON Semiconductor",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 72.87,
-      "description": null,
+      "priceEur": 67.08,
+      "description": "ON Semiconductor ist ein US-amerikanischer Halbleiterhersteller mit Hauptsitz in Phoenix, Arizona. On Semiconductor betreibt 24 Produktionsstätten, 28 Design- und 6 weitere…",
       "politician": null,
       "track": null,
       "sig": {
@@ -544,19 +544,19 @@
           "active": false
         }
       },
-      "topic": "Utilities",
+      "topic": "Information Technology",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "WAB",
-      "name": "Wabtec",
+      "tk": "SBAC",
+      "name": "SBA Communications",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 264.03,
-      "description": null,
+      "priceEur": 175.82,
+      "description": "SBA Communications Corporation is a real estate investment trust which owns and operates wireless infrastructure in the United States, Canada, Central America, South America, and…",
       "politician": null,
       "track": null,
       "sig": {
@@ -578,7 +578,7 @@
           "active": false
         }
       },
-      "topic": "Industrials",
+      "topic": "Real Estate",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
@@ -623,7 +623,7 @@
       "score": 0,
       "reaction": -2.0,
       "priceEur": 24.54,
-      "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -687,7 +687,7 @@
       "score": 1,
       "reaction": -2.9,
       "priceEur": 58.06,
-      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
+      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
       "sig": {
@@ -787,7 +787,7 @@
       "score": 0,
       "reaction": -2.3,
       "priceEur": 39.64,
-      "description": null,
+      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
       "sig": {
