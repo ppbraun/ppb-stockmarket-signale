@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:34:38.163766+00:00",
+  "generated_at": "2026-12-21T15:04:52.275255+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 10.2,
-      "priceEur": 371.31,
+      "reaction": 9.2,
+      "priceEur": null,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -80,7 +80,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 1.7,
-      "priceEur": 273.01,
+      "reaction": -1.0,
+      "priceEur": null,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
@@ -150,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "17Std"
+          "age": "18Std"
         },
         "predict": {
           "active": false
@@ -169,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.9,
-      "priceEur": 213.28,
+      "reaction": 1.1,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -185,7 +185,7 @@
         },
         "macro": {
           "active": true,
-          "age": "5Std"
+          "age": "6Std"
         },
         "predict": {
           "active": false
@@ -204,8 +204,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.4,
-      "priceEur": 140.7,
+      "reaction": -0.7,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -239,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.7,
-      "priceEur": 45.46,
+      "reaction": -0.7,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -255,7 +255,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -274,9 +274,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.1,
-      "priceEur": 142.28,
-      "description": null,
+      "reaction": -0.7,
+      "priceEur": null,
+      "description": "Jack Henry & Associates, also known as Jack Henry, is an American financial technology company that provides a broad range of technology solutions and payment processing services…",
       "politician": null,
       "track": null,
       "sig": {
@@ -308,8 +308,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.6,
-      "priceEur": 301.97,
+      "reaction": -1.2,
+      "priceEur": null,
       "description": "Die Royal Caribbean Group  ist ein Kreuzfahrtunternehmen mit Sitz in Monrovia und operativer Hauptzentrale in Miami. Das Unternehmen ist das weltweit zweitgrößte…",
       "politician": null,
       "track": null,
@@ -343,8 +343,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -1.9,
-      "priceEur": 140.11,
+      "reaction": -5.0,
+      "priceEur": null,
       "description": "KLA Corporation ist ein weltweites Unternehmen aus den Vereinigten Staaten, das Geräte zur Waferinspektion und Halbleiter-Produktionsüberwachung herstellt. Der Hauptsitz des…",
       "politician": null,
       "track": null,
@@ -378,8 +378,43 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.8,
-      "priceEur": 84.01,
+      "reaction": -2.0,
+      "priceEur": null,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "3T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "4Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Discretionary",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "TSLA",
+      "name": "Tesla, Inc.",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": 0.3,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -408,49 +443,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "TSLA",
-      "name": "Tesla, Inc.",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 2.0,
-      "priceEur": 374.78,
-      "description": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs),…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "3T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "2Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Discretionary",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "DLR",
       "name": "Digital Realty",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 161.43,
-      "description": "Digital Realty ist ein US-amerikanisches Unternehmen mit Sitz in Austin, das sich auf den Betrieb von Rechenzentren und das Bereitstellen von Interconnection-Services…",
+      "reaction": -0.2,
+      "priceEur": null,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -478,13 +478,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "STT",
-      "name": "State Street Corporation",
+      "tk": "SRE",
+      "name": "Sempra",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 145.98,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -507,19 +507,19 @@
           "active": false
         }
       },
-      "topic": "Financials",
+      "topic": "Utilities",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "STLD",
-      "name": "Steel Dynamics",
+      "tk": "CIEN",
+      "name": "Ciena",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 201.07,
-      "description": null,
+      "priceEur": null,
+      "description": "Ciena Corporation ist ein Unternehmen für optische Netzwerksysteme und Software aus den Vereinigten Staaten. Das Unternehmen ist im S&P 500 gelistet. Der Sitz befindet sich in…",
       "politician": null,
       "track": null,
       "sig": {
@@ -541,19 +541,19 @@
           "active": false
         }
       },
-      "topic": "Materials",
+      "topic": "Information Technology",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "ARES",
-      "name": "Ares Management",
+      "tk": "NSC",
+      "name": "Norfolk Southern",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 120.8,
-      "description": "Ares Management Corporation ist eine US-amerikanische Investmentgesellschaft, die in den Bereichen Privatkredite, Private Equity und Immobilien tätig ist. Das Unternehmen wurde…",
+      "priceEur": null,
+      "description": "Die Norfolk Southern Railway ist eine US-amerikanische Class-1-Bahngesellschaft. Sie ist die Führungsgesellschaft der Bahnaktivitäten der Norfolk Southern Corporation und – neben…",
       "politician": null,
       "track": null,
       "sig": {
@@ -575,7 +575,7 @@
           "active": false
         }
       },
-      "topic": "Financials",
+      "topic": "Industrials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
@@ -584,9 +584,9 @@
       "name": "Alibaba Group Holding",
       "broker": true,
       "market": "cn",
-      "score": 2,
-      "reaction": 0.4,
-      "priceEur": 80.08,
+      "score": 1,
+      "reaction": 0.2,
+      "priceEur": null,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -599,10 +599,10 @@
         },
         "macro": {
           "active": true,
-          "age": "1T"
+          "age": "5Std"
         },
         "predict": {
-          "active": true
+          "active": false
         },
         "buzz": {
           "active": false
@@ -610,7 +610,7 @@
       },
       "topic": "Consumer Discretionary",
       "ethics": [],
-      "why": "Live-Signal: erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+      "why": "Live-Signal: erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "JD",
@@ -618,9 +618,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -0.6,
-      "priceEur": 24.88,
-      "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
+      "reaction": -1.3,
+      "priceEur": null,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -650,8 +650,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 2.2,
-      "priceEur": 82.18,
+      "reaction": 2.9,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -682,9 +682,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.4,
-      "priceEur": 60.01,
-      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
+      "reaction": -0.4,
+      "priceEur": null,
+      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
       "politician": null,
       "track": null,
       "sig": {
@@ -714,8 +714,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 0.9,
-      "priceEur": 2.6,
+      "reaction": -0.7,
+      "priceEur": null,
       "description": null,
       "politician": null,
       "track": null,
@@ -746,9 +746,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 1.2,
-      "priceEur": 11.29,
-      "description": null,
+      "reaction": 0.5,
+      "priceEur": null,
+      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -780,8 +780,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -2.5,
-      "priceEur": 39.57,
+      "reaction": -2.4,
+      "priceEur": null,
       "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
@@ -812,8 +812,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.2,
-      "priceEur": 100.21,
+      "reaction": -1.4,
+      "priceEur": null,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
