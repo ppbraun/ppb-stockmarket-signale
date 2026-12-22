@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:34:41.055443+00:00",
+  "generated_at": "2026-12-22T06:04:38.079317+00:00",
   "newsTopics": [
     {
       "topic": "Cybersecurity",
@@ -8,13 +8,8 @@
     },
     {
       "topic": "Zölle / Handelskonflikt",
-      "vol": 1,
-      "pct": 50
-    },
-    {
-      "topic": "Energie / Öl & Gas",
-      "vol": 1,
-      "pct": 50
+      "vol": 0,
+      "pct": 0
     },
     {
       "topic": "Fed-Zinspolitik",
@@ -42,6 +37,11 @@
       "pct": 0
     },
     {
+      "topic": "Energie / Öl & Gas",
+      "vol": 0,
+      "pct": 0
+    },
+    {
       "topic": "Gesundheit / FDA-Zulassungen",
       "vol": 0,
       "pct": 0
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 9.7,
-      "priceEur": 369.43,
+      "reaction": 10.8,
+      "priceEur": 373.39,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -75,42 +75,7 @@
         },
         "insider": {
           "active": true,
-          "age": "4T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "2Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "COHR",
-      "name": "Coherent Corp.",
-      "broker": true,
-      "market": "us",
-      "score": 3,
-      "reaction": -1.2,
-      "priceEur": 265.16,
-      "description": null,
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "4T",
+          "age": "5T",
           "src": "SEC"
         },
         "macro": {
@@ -129,14 +94,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "KLAC",
-      "name": "KLA Corporation",
+      "tk": "COHR",
+      "name": "Coherent Corp.",
       "broker": true,
       "market": "us",
-      "score": 2,
-      "reaction": -5.1,
-      "priceEur": 135.42,
-      "description": null,
+      "score": 3,
+      "reaction": -1.0,
+      "priceEur": 265.75,
+      "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
       "sig": {
@@ -145,15 +110,15 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "5T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "10Std"
         },
         "predict": {
-          "active": false
+          "active": true
         },
         "buzz": {
           "active": false
@@ -161,7 +126,7 @@
       },
       "topic": "Information Technology",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
       "tk": "LULU",
@@ -169,9 +134,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.2,
-      "priceEur": 84.82,
-      "description": null,
+      "reaction": -0.8,
+      "priceEur": 84.0,
+      "description": "Lululemon Athletica Inc. [ˈluːluˌlɛmən], gestaltet als lululemon athletica, ist ein kanadischer Einzelhändler für Sportbekleidung. Lululemon wurde in Kanada als Einzelhändler für…",
       "politician": null,
       "track": null,
       "sig": {
@@ -180,12 +145,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "13Std"
         },
         "predict": {
           "active": false
@@ -204,9 +169,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 367.36,
-      "description": null,
+      "reaction": -0.5,
+      "priceEur": 365.69,
+      "description": "Tesla, Inc. ist ein börsennotiertes US-amerikanisches Automobil- und Energieunternehmen mit Sitz in Austin, das neben Elektroautos auch Batteriespeicher,…",
       "politician": null,
       "track": null,
       "sig": {
@@ -215,12 +180,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "5Std"
         },
         "predict": {
           "active": false
@@ -239,9 +204,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 161.4,
-      "description": null,
+      "reaction": -0.2,
+      "priceEur": 161.04,
+      "description": "Digital Realty is an American real estate investment trust that owns, operates, and invests in carrier-neutral data centers across the world. The company offers data center,…",
       "politician": null,
       "track": null,
       "sig": {
@@ -250,12 +215,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "10Std"
+          "age": "20Std"
         },
         "predict": {
           "active": false
@@ -275,8 +240,8 @@
       "market": "us",
       "score": 2,
       "reaction": -1.0,
-      "priceEur": 182.1,
-      "description": "Vertiv ist ein amerikanischer, multinationaler Anbieter von kritischen Infrastrukturlösungen und Dienstleistungen für Rechenzentren, Kommunikationsnetzwerke sowie kommerzielle und…",
+      "priceEur": 182.2,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -285,12 +250,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "12Std"
         },
         "predict": {
           "active": false
@@ -309,9 +274,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.2,
-      "priceEur": 76.52,
-      "description": "Delta Air Lines, im Markenauftritt kurz Delta, ist eine US-amerikanische Fluggesellschaft mit Sitz in Atlanta und Mitglied der Luftfahrtallianz SkyTeam. Sie zählt zu den Major…",
+      "reaction": 0.6,
+      "priceEur": 76.78,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -320,12 +285,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "6Std"
         },
         "predict": {
           "active": false
@@ -344,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.3,
-      "priceEur": 52.54,
+      "reaction": 0.4,
+      "priceEur": 52.57,
       "description": "Trimble Inc. is an American software, hardware, and services technology company that was founded in 1978. Its headquarters is in Westminster, Colorado. It is publicly traded on…",
       "politician": null,
       "track": null,
@@ -355,7 +320,7 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
@@ -377,10 +342,10 @@
       "name": "Teradyne",
       "broker": true,
       "market": "us",
-      "score": 2,
-      "reaction": 0.5,
-      "priceEur": 224.67,
-      "description": null,
+      "score": 1,
+      "reaction": 2.1,
+      "priceEur": 228.18,
+      "description": "Teradyne ist ein in North Reading beheimateter US-amerikanischer Hersteller von Testsystemen für Mikroprozessoren und weiteren elektronischen Bausteinen.",
       "politician": null,
       "track": null,
       "sig": {
@@ -389,12 +354,11 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
-          "active": true,
-          "age": "6Std"
+          "active": false
         },
         "predict": {
           "active": false
@@ -405,7 +369,7 @@
       },
       "topic": "Information Technology",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
       "tk": "WMT",
@@ -413,9 +377,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.5,
-      "priceEur": 113.85,
-      "description": "Walmart Inc. is an American multinational omnichannel retail corporation that operates a chain of hypermarkets, discount department stores, grocery stores, pharmacies, gas…",
+      "reaction": 0.3,
+      "priceEur": 113.63,
+      "description": "Walmart Inc. ist ein weltweit tätiger US-amerikanischer Einzelhandelskonzern, der einen großen Teil des US-Marktes beherrscht. Walmart ist in der Liste Fortune Global 500 auf…",
       "politician": null,
       "track": null,
       "sig": {
@@ -424,12 +388,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "9Std"
         },
         "predict": {
           "active": false
@@ -448,9 +412,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.2,
-      "priceEur": 449.23,
-      "description": "Synopsys, Inc. is an American multinational electronic design automation (EDA) company headquartered in Sunnyvale, California, that focuses on design and verification of silicon…",
+      "reaction": -1.5,
+      "priceEur": 441.37,
+      "description": "Synopsys Inc. ist ein Technologie-Unternehmen in den Bereichen Halbleiter-Design-Software (EDA), IP-Core, Design-for-Manufacturing und Verifikation.",
       "politician": null,
       "track": null,
       "sig": {
@@ -459,12 +423,12 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "4T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "9Std"
         },
         "predict": {
           "active": false
@@ -478,13 +442,48 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "STLD",
-      "name": "Steel Dynamics",
+      "tk": "CIEN",
+      "name": "Ciena",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": 1.1,
+      "priceEur": 274.18,
+      "description": "Ciena Corporation ist ein Unternehmen für optische Netzwerksysteme und Software aus den Vereinigten Staaten. Das Unternehmen ist im S&P 500 gelistet. Der Sitz befindet sich in…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "4T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "14Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "CASY",
+      "name": "Casey's",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 200.18,
+      "priceEur": 707.92,
       "description": null,
       "politician": null,
       "track": null,
@@ -494,41 +493,7 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Materials",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
-    },
-    {
-      "tk": "HRL",
-      "name": "Hormel Foods",
-      "broker": true,
-      "market": "us",
-      "score": 1,
-      "reaction": null,
-      "priceEur": 17.21,
-      "description": "Hormel Foods ist ein US-amerikanischer Nahrungsmittelhersteller aus Austin (Minnesota). Vor allem bekannt ist Hormel als Produzent von Frühstücksfleisch der Marke Spam. Neben der…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "3T",
+          "age": "1T",
           "src": "SEC"
         },
         "macro": {
@@ -546,14 +511,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "CIEN",
-      "name": "Ciena",
+      "tk": "SMCI",
+      "name": "Supermicro",
       "broker": true,
       "market": "us",
       "score": 2,
       "reaction": null,
-      "priceEur": 271.26,
-      "description": "Ciena Corporation ist ein Unternehmen für optische Netzwerksysteme und Software aus den Vereinigten Staaten. Das Unternehmen ist im S&P 500 gelistet. Der Sitz befindet sich in…",
+      "priceEur": 24.7,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -562,12 +527,47 @@
         },
         "insider": {
           "active": true,
-          "age": "3T",
+          "age": "1T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "12Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "MRVL",
+      "name": "Marvell Technology",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 163.35,
+      "description": "Marvell Technology Group ist ein US-amerikanischer fabless Hersteller von Speicher-, Telekommunikations- und Halbleiter-Produkten.",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "10Std"
         },
         "predict": {
           "active": false
@@ -586,8 +586,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -0.3,
-      "priceEur": 79.5,
+      "reaction": -0.7,
+      "priceEur": 79.13,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -600,7 +600,7 @@
         },
         "macro": {
           "active": true,
-          "age": "9Std"
+          "age": "10Std"
         },
         "predict": {
           "active": true
@@ -619,8 +619,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.9,
-      "priceEur": 24.56,
+      "reaction": -2.1,
+      "priceEur": 24.52,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -651,8 +651,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 2.1,
-      "priceEur": 82.12,
+      "reaction": 1.9,
+      "priceEur": 81.95,
       "description": null,
       "politician": null,
       "track": null,
@@ -685,7 +685,7 @@
       "score": 1,
       "reaction": -1.3,
       "priceEur": 58.98,
-      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
+      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
       "politician": null,
       "track": null,
       "sig": {
@@ -715,8 +715,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 0.0,
-      "priceEur": 2.58,
+      "reaction": -0.4,
+      "priceEur": 2.57,
       "description": null,
       "politician": null,
       "track": null,
@@ -746,9 +746,9 @@
       "name": "Li Auto",
       "broker": true,
       "market": "cn",
-      "score": 1,
-      "reaction": 2.4,
-      "priceEur": 11.42,
+      "score": 2,
+      "reaction": 2.5,
+      "priceEur": 11.43,
       "description": null,
       "politician": null,
       "track": null,
@@ -758,11 +758,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1Std",
+          "age": "1T",
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "16Std"
         },
         "predict": {
           "active": false
@@ -773,7 +774,7 @@
       },
       "topic": "Consumer Discretionary",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "TCOM",
@@ -781,8 +782,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -2.4,
-      "priceEur": 39.6,
+      "reaction": -2.7,
+      "priceEur": 39.5,
       "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
@@ -813,8 +814,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.1,
-      "priceEur": 100.29,
+      "reaction": -1.4,
+      "priceEur": 100.02,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
