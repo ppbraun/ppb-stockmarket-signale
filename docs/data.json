@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:34:30.575768+00:00",
+  "generated_at": "2026-12-22T15:04:55.414420+00:00",
   "newsTopics": [
     {
       "topic": "Zölle / Handelskonflikt",
@@ -13,11 +13,6 @@
     },
     {
       "topic": "Energie / Öl & Gas",
-      "vol": 1,
-      "pct": 100
-    },
-    {
-      "topic": "Schifffahrt / Lieferketten",
       "vol": 1,
       "pct": 100
     },
@@ -47,6 +42,11 @@
       "pct": 0
     },
     {
+      "topic": "Schifffahrt / Lieferketten",
+      "vol": 0,
+      "pct": 0
+    },
+    {
       "topic": "Krypto-Regulierung",
       "vol": 0,
       "pct": 0
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 6.3,
-      "priceEur": 357.97,
+      "reaction": 5.4,
+      "priceEur": 355.11,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -11.2,
-      "priceEur": 238.21,
+      "reaction": -13.0,
+      "priceEur": 233.39,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
@@ -129,83 +129,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "PANW",
-      "name": "Palo Alto Networks",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -0.8,
-      "priceEur": 457.21,
-      "description": "Palo Alto Networks, Inc. ist ein amerikanisches multinationales IT-Sicherheitsunternehmen mit Hauptsitz in Santa Clara, Kalifornien. Seine Kernprodukte sind eine Plattform, die…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "1Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "PLD",
-      "name": "Prologis",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.5,
-      "priceEur": 120.86,
-      "description": "Prologis is a real estate investment trust headquartered in San Francisco that invests in logistics facilities. The company was formed through the merger of AMB Property…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "6Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Real Estate",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "ARE",
       "name": "Alexandria Real Estate Equities",
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 0.1,
-      "priceEur": 36.8,
+      "reaction": -0.1,
+      "priceEur": 36.73,
       "description": null,
       "politician": null,
       "track": null,
@@ -239,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.7,
-      "priceEur": 192.0,
+      "reaction": -1.3,
+      "priceEur": 190.93,
       "description": null,
       "politician": null,
       "track": null,
@@ -274,9 +204,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.4,
-      "priceEur": 47.04,
-      "description": "Verizon Communications Inc. is an American telecommunications company headquartered in New York City. It is the world's second-largest telecommunications company by revenue and…",
+      "reaction": 0.1,
+      "priceEur": 46.92,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -290,7 +220,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "1Std"
         },
         "predict": {
           "active": false
@@ -309,9 +239,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -1.5,
-      "priceEur": 104.37,
-      "description": "Reddit is an American social news website, news aggregator, forum and social media platform. Registered users submit content to the site such as links, text posts, images, and…",
+      "reaction": -0.4,
+      "priceEur": 105.49,
+      "description": "Reddit ist ein Internetforum und Social-News-Aggregator. Auf der Social-Media-Website (Online-Community) können registrierte Benutzer Inhalte einstellen und mit anderen Nutzern…",
       "politician": null,
       "track": null,
       "sig": {
@@ -325,7 +255,7 @@
         },
         "macro": {
           "active": true,
-          "age": "8Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -344,8 +274,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -3.0,
-      "priceEur": 282.18,
+      "reaction": -3.8,
+      "priceEur": 279.81,
       "description": "Jabil Circuit Inc. ist ein US-amerikanischer Auftragshersteller für Elektronikartikel. Mit einem Umsatz von 34,7 Mrd. USD im Geschäftsjahr 2022/23 zählt er zu den größten…",
       "politician": null,
       "track": null,
@@ -379,78 +309,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -4.3,
-      "priceEur": 327.45,
+      "reaction": -5.2,
+      "priceEur": 324.56,
       "description": "Western Digital Corporation ist ein US-amerikanischer Hersteller von Festplattenlaufwerken und Speicherprodukten mit Hauptsitz in San José (Kalifornien).",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "22Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "NVR",
-      "name": "NVR, Inc.",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 4515.48,
-      "description": "NVR, Inc. is an American company engaged in home construction headquartered in Reston, Virginia. It also operates a mortgage banking and title services business. The company…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Discretionary",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "MCHP",
-      "name": "Microchip Technology",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -3.0,
-      "priceEur": 58.85,
-      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -478,14 +339,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "YUM",
-      "name": "Yum! Brands",
+      "tk": "NVR",
+      "name": "NVR, Inc.",
       "broker": true,
       "market": "us",
       "score": 1,
-      "reaction": null,
-      "priceEur": 153.02,
-      "description": null,
+      "reaction": -0.3,
+      "priceEur": 4502.24,
+      "description": "NVR, Inc. is an American company engaged in home construction headquartered in Reston, Virginia. It also operates a mortgage banking and title services business. The company…",
       "politician": null,
       "track": null,
       "sig": {
@@ -512,13 +373,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "DUK",
-      "name": "Duke Energy",
+      "tk": "MCHP",
+      "name": "Microchip Technology",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 118.07,
+      "reaction": -2.2,
+      "priceEur": 59.33,
       "description": null,
       "politician": null,
       "track": null,
@@ -534,6 +395,41 @@
         "macro": {
           "active": true,
           "age": "1Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "DUK",
+      "name": "Duke Energy",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": 0.2,
+      "priceEur": 118.36,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -552,8 +448,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 69.51,
+      "reaction": -0.2,
+      "priceEur": 69.34,
       "description": null,
       "politician": null,
       "track": null,
@@ -568,7 +464,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -582,13 +478,116 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
+      "tk": "GLW",
+      "name": "Corning Inc.",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 98.28,
+      "description": "Die Corning, Inc. ist ein Unternehmen aus den Vereinigten Staaten mit Sitz in Corning, New York. Das im Aktienindex S&P 500 gelistete Unternehmen beschäftigt rund 52.000…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "17Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "CASY",
+      "name": "Casey's",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 719.26,
+      "description": "Casey's General Stores, Inc. is a chain of convenience stores that operates in the Midwestern and Southern United States. It is the third-largest chain in the country by locations…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Staples",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
+      "tk": "VMRK",
+      "name": "Vivmark Residential",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 61.99,
+      "description": "Vivmark Residential, based in Arlington, Virginia, and Chicago, Illinois, is a real estate investment trust that invests in apartments. As of August 2026, the company owned or had…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Real Estate",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
       "tk": "BABA",
       "name": "Alibaba Group Holding",
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -2.6,
-      "priceEur": 77.6,
+      "reaction": -2.1,
+      "priceEur": 78.08,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -620,9 +619,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.6,
-      "priceEur": 24.62,
-      "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
+      "reaction": -0.9,
+      "priceEur": 24.81,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -652,8 +651,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 1.7,
-      "priceEur": 81.73,
+      "reaction": 4.0,
+      "priceEur": 83.59,
       "description": null,
       "politician": null,
       "track": null,
@@ -684,8 +683,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -3.0,
-      "priceEur": 57.98,
+      "reaction": -2.4,
+      "priceEur": 58.33,
       "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
@@ -698,7 +697,7 @@
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "8Std"
         },
         "predict": {
           "active": true
@@ -716,9 +715,9 @@
       "name": "NIO Inc.",
       "broker": true,
       "market": "cn",
-      "score": 0,
-      "reaction": -2.5,
-      "priceEur": 2.51,
+      "score": 1,
+      "reaction": -0.7,
+      "priceEur": 2.56,
       "description": null,
       "politician": null,
       "track": null,
@@ -730,7 +729,8 @@
           "active": false
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "22Std"
         },
         "predict": {
           "active": false
@@ -741,7 +741,7 @@
       },
       "topic": "Consumer Discretionary",
       "ethics": [],
-      "why": "Insider-Filing vorhanden, aber (noch) keine weiteren Signale."
+      "why": "Live-Signal: erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "LI",
@@ -749,9 +749,9 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 1.7,
-      "priceEur": 11.35,
-      "description": null,
+      "reaction": 2.3,
+      "priceEur": 11.41,
+      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -784,9 +784,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -2.2,
-      "priceEur": 39.69,
-      "description": null,
+      "reaction": -1.7,
+      "priceEur": 39.91,
+      "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
       "sig": {
@@ -816,9 +816,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.6,
-      "priceEur": 99.84,
-      "description": "NetEase, Inc. is a Chinese Internet technology company. Its businesses include video games, news aggregation, music streaming, advertising, email, and e-commerce. It was founded…",
+      "reaction": -1.0,
+      "priceEur": 100.39,
+      "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
       "sig": {
