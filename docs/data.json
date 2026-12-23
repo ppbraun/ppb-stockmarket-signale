@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-23T17:04:41.807911+00:00",
+  "generated_at": "2026-12-23T17:34:56.099156+00:00",
   "newsTopics": [
-    {
-      "topic": "Energie / Öl & Gas",
-      "vol": 4,
-      "pct": 100
-    },
-    {
-      "topic": "Halbleiter / Chips",
-      "vol": 1,
-      "pct": 25
-    },
     {
       "topic": "Zölle / Handelskonflikt",
       "vol": 0,
@@ -33,6 +23,16 @@
     },
     {
       "topic": "KI-Infrastruktur",
+      "vol": 0,
+      "pct": 0
+    },
+    {
+      "topic": "Halbleiter / Chips",
+      "vol": 0,
+      "pct": 0
+    },
+    {
+      "topic": "Energie / Öl & Gas",
       "vol": 0,
       "pct": 0
     },
@@ -65,7 +65,7 @@
       "market": "us",
       "score": 3,
       "reaction": 9.6,
-      "priceEur": 370.3,
+      "priceEur": 370.37,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -80,7 +80,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1Std"
+          "age": "2Std"
         },
         "predict": {
           "active": true
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -12.1,
-      "priceEur": 236.49,
+      "reaction": -12.2,
+      "priceEur": 236.3,
       "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
       "politician": null,
       "track": null,
@@ -134,43 +134,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -0.5,
-      "priceEur": 171.68,
-      "description": "Die Agilent Technologies, Inc., kurz auch Agilent, ist ein US-amerikanisches Technologieunternehmen mit Sitz in Santa Clara, Kalifornien, das analytische Messgeräte herstellt.",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "4Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Health Care",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "DG",
-      "name": "Dollar General",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.0,
-      "priceEur": 131.94,
+      "reaction": -0.4,
+      "priceEur": 171.83,
       "description": null,
       "politician": null,
       "track": null,
@@ -185,18 +150,18 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "5Std"
         },
         "predict": {
-          "active": false
+          "active": true
         },
         "buzz": {
           "active": false
         }
       },
-      "topic": "Consumer Staples",
+      "topic": "Health Care",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
       "tk": "PODD",
@@ -204,8 +169,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 0.7,
-      "priceEur": 131.47,
+      "reaction": 0.0,
+      "priceEur": 130.53,
       "description": null,
       "politician": null,
       "track": null,
@@ -220,7 +185,7 @@
         },
         "macro": {
           "active": true,
-          "age": "4Std"
+          "age": "5Std"
         },
         "predict": {
           "active": true
@@ -234,49 +199,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "F",
-      "name": "Ford Motor Company",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.1,
-      "priceEur": 11.8,
-      "description": null,
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "2Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Discretionary",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "UNH",
       "name": "UnitedHealth Group",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.1,
-      "priceEur": 325.93,
-      "description": "UnitedHealth ist ein US-amerikanischer börsennotierter Versicherungskonzern mit Firmensitz in Minnetonka, Minnesota. Das Unternehmen ist im Aktienindex S&P 500 gelistet und wurde…",
+      "reaction": -0.3,
+      "priceEur": 325.11,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -309,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 252.44,
+      "reaction": 0.3,
+      "priceEur": 253.28,
       "description": "Ciena Corporation ist ein Unternehmen für optische Netzwerksysteme und Software aus den Vereinigten Staaten. Das Unternehmen ist im S&P 500 gelistet. Der Sitz befindet sich in…",
       "politician": null,
       "track": null,
@@ -344,8 +274,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.3,
-      "priceEur": 593.56,
+      "reaction": 0.2,
+      "priceEur": 593.14,
       "description": "John Deere bezeichnet die Hauptmarke des US-amerikanischen Industrieunternehmens Deere & Company. Sie geht zurück auf den gleichnamigen Unternehmensgründer. Das Unternehmen ist…",
       "politician": null,
       "track": null,
@@ -379,9 +309,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.1,
-      "priceEur": 139.27,
-      "description": null,
+      "reaction": 0.0,
+      "priceEur": 139.17,
+      "description": "Vistra Corp. is an integrated retail electricity and power generation company based in Irving, Texas. The company is the largest competitive power generator in the U.S. with a…",
       "politician": null,
       "track": null,
       "sig": {
@@ -395,7 +325,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "4Std"
         },
         "predict": {
           "active": false
@@ -414,9 +344,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.5,
-      "priceEur": 137.87,
-      "description": null,
+      "reaction": 0.6,
+      "priceEur": 137.96,
+      "description": "Dollar Tree ist ein US-amerikanischer Betreiber von Billig-Gemischtwarenläden. Der Sitz des Unternehmens befindet sich in Chesapeake im US-Bundesstaat Virginia. Dollar Tree…",
       "politician": null,
       "track": null,
       "sig": {
@@ -430,7 +360,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "4Std"
         },
         "predict": {
           "active": false
@@ -449,9 +379,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.1,
-      "priceEur": 290.57,
-      "description": null,
+      "reaction": 0.0,
+      "priceEur": 290.81,
+      "description": "Keysight Technologies ist ein US-amerikanischer Messgeräte-Hersteller. Das Unternehmen ist die 2014 von Agilent Technologies ausgegliederte elektronische Messgeräte-Sparte und…",
       "politician": null,
       "track": null,
       "sig": {
@@ -484,8 +414,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 1203.4,
+      "reaction": -0.3,
+      "priceEur": 1199.75,
       "description": null,
       "politician": null,
       "track": null,
@@ -519,9 +449,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 583.44,
-      "description": "FICO, originally Fair, Isaac and Company, is an American data analytics company based in Bozeman, Montana, focused on credit scoring services. It was founded by Bill Fair and Earl…",
+      "reaction": -0.3,
+      "priceEur": 581.42,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -549,14 +479,49 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "FE",
-      "name": "FirstEnergy",
+      "tk": "SO",
+      "name": "Southern Company",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 42.47,
-      "description": "FirstEnergy ist ein US-amerikanisches Energieversorgungsunternehmen mit Hauptsitz in Akron im Bundesstaat Ohio. Das Unternehmen ist im S&P 500 und Dow Jones Composite Average…",
+      "priceEur": 87.44,
+      "description": "Southern Company ist ein US-amerikanisches Energieunternehmen mit Sitz in Atlanta, Georgia. Das Unternehmen ist im Aktienindex S&P 500 und im Dow Jones Utility Average gelistet…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1Std",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "3Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Utilities",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "HAS",
+      "name": "Hasbro",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 100.9,
+      "description": "Hasbro ist ein US-amerikanischer Spielwarenhersteller mit Sitz in Pawtucket, Rhode Island in den USA. Die Firmenbezeichnung setzt sich als Akronym zusammen aus den Namen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -569,7 +534,8 @@
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "19Std"
         },
         "predict": {
           "active": false
@@ -578,9 +544,44 @@
           "active": false
         }
       },
-      "topic": "Utilities",
+      "topic": "Consumer Discretionary",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "EBAY",
+      "name": "eBay Inc.",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 92.81,
+      "description": "eBay ist ein US-amerikanisches Unternehmen, das einen der größten Online-Marktplätze betreibt. Es wurde am 3. September 1995 von Pierre Omidyar im kalifornischen San José unter…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "3Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Discretionary",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
@@ -588,8 +589,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -1.0,
-      "priceEur": 79.14,
+      "reaction": -0.8,
+      "priceEur": 79.28,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -602,7 +603,7 @@
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "8Std"
         },
         "predict": {
           "active": true
@@ -621,9 +622,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.4,
-      "priceEur": 25.2,
-      "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
+      "reaction": 0.7,
+      "priceEur": 25.26,
+      "description": "JD.com, Inc., also known as Jingdong Group, formerly called 360buy, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. The…",
       "politician": null,
       "track": null,
       "sig": {
@@ -655,7 +656,7 @@
       "market": "cn",
       "score": 0,
       "reaction": 4.6,
-      "priceEur": 84.32,
+      "priceEur": 84.29,
       "description": null,
       "politician": null,
       "track": null,
@@ -687,7 +688,7 @@
       "market": "cn",
       "score": 2,
       "reaction": -2.1,
-      "priceEur": 58.69,
+      "priceEur": 58.7,
       "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
@@ -700,7 +701,7 @@
         },
         "macro": {
           "active": true,
-          "age": "19Std"
+          "age": "20Std"
         },
         "predict": {
           "active": true
@@ -719,7 +720,7 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -5.3,
+      "reaction": -5.1,
       "priceEur": 2.45,
       "description": null,
       "politician": null,
@@ -752,9 +753,9 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 2.2,
-      "priceEur": 11.43,
-      "description": null,
+      "reaction": 2.3,
+      "priceEur": 11.44,
+      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -788,7 +789,7 @@
       "market": "cn",
       "score": 0,
       "reaction": -1.3,
-      "priceEur": 40.18,
+      "priceEur": 40.16,
       "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
@@ -819,8 +820,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 1.7,
-      "priceEur": 103.45,
+      "reaction": 1.8,
+      "priceEur": 103.48,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
