@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T19:04:48.093035+00:00",
+  "generated_at": "2026-12-24T06:04:43.097504+00:00",
   "newsTopics": [
     {
       "topic": "Energie / Öl & Gas",
-      "vol": 4,
+      "vol": 5,
       "pct": 100
     },
     {
       "topic": "Fed-Zinspolitik",
       "vol": 1,
-      "pct": 25
+      "pct": 20
     },
     {
-      "topic": "Halbleiter / Chips",
+      "topic": "Schifffahrt / Lieferketten",
       "vol": 1,
-      "pct": 25
+      "pct": 20
     },
     {
       "topic": "Zölle / Handelskonflikt",
@@ -37,12 +37,12 @@
       "pct": 0
     },
     {
-      "topic": "Gesundheit / FDA-Zulassungen",
+      "topic": "Halbleiter / Chips",
       "vol": 0,
       "pct": 0
     },
     {
-      "topic": "Schifffahrt / Lieferketten",
+      "topic": "Gesundheit / FDA-Zulassungen",
       "vol": 0,
       "pct": 0
     },
@@ -64,114 +64,9 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 9.7,
-      "priceEur": 370.6,
+      "reaction": 10.8,
+      "priceEur": 374.27,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "6T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "1Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "COHR",
-      "name": "Coherent Corp.",
-      "broker": true,
-      "market": "us",
-      "score": 3,
-      "reaction": -11.1,
-      "priceEur": 239.31,
-      "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "6T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "1Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "A",
-      "name": "Agilent Technologies",
-      "broker": true,
-      "market": "us",
-      "score": 3,
-      "reaction": -0.1,
-      "priceEur": 172.48,
-      "description": "Die Agilent Technologies, Inc., kurz auch Agilent, ist ein US-amerikanisches Technologieunternehmen mit Sitz in Santa Clara, Kalifornien, das analytische Messgeräte herstellt.",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "4Std"
-        },
-        "predict": {
-          "active": true
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Health Care",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
-    },
-    {
-      "tk": "PODD",
-      "name": "Insulet Corporation",
-      "broker": true,
-      "market": "us",
-      "score": 3,
-      "reaction": 0.7,
-      "priceEur": 131.48,
-      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -194,19 +89,124 @@
           "active": false
         }
       },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+    },
+    {
+      "tk": "COHR",
+      "name": "Coherent Corp.",
+      "broker": true,
+      "market": "us",
+      "score": 3,
+      "reaction": -8.9,
+      "priceEur": 245.11,
+      "description": "Coherent Corp., vormals II-VI Incorporated, ist ein amerikanischer Hersteller von II-VI-Verbindungshalbleitern und Lasern mit Sitz in Pennsylvania. Es werden Zinkselenid für…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "7T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "7Std"
+        },
+        "predict": {
+          "active": true
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+    },
+    {
+      "tk": "A",
+      "name": "Agilent Technologies",
+      "broker": true,
+      "market": "us",
+      "score": 3,
+      "reaction": -0.2,
+      "priceEur": 172.16,
+      "description": "Die Agilent Technologies, Inc., kurz auch Agilent, ist ein US-amerikanisches Technologieunternehmen mit Sitz in Santa Clara, Kalifornien, das analytische Messgeräte herstellt.",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "2T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "8Std"
+        },
+        "predict": {
+          "active": true
+        },
+        "buzz": {
+          "active": false
+        }
+      },
       "topic": "Health Care",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "FICO",
-      "name": "Fair Isaac",
+      "tk": "PODD",
+      "name": "Insulet Corporation",
+      "broker": true,
+      "market": "us",
+      "score": 3,
+      "reaction": 1.8,
+      "priceEur": 132.84,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "2T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "17Std"
+        },
+        "predict": {
+          "active": true
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Health Care",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+    },
+    {
+      "tk": "SO",
+      "name": "Southern Company",
       "broker": true,
       "market": "us",
       "score": 2,
       "reaction": 0.1,
-      "priceEur": 583.77,
-      "description": null,
+      "priceEur": 87.5,
+      "description": "Southern Company ist ein US-amerikanisches Energieunternehmen mit Sitz in Atlanta, Georgia. Das Unternehmen ist im Aktienindex S&P 500 und im Dow Jones Utility Average gelistet…",
       "politician": null,
       "track": null,
       "sig": {
@@ -220,42 +220,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1T"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "SO",
-      "name": "Southern Company",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": -0.1,
-      "priceEur": 87.31,
-      "description": "Southern Company ist ein US-amerikanisches Energieunternehmen mit Sitz in Atlanta, Georgia. Das Unternehmen ist im Aktienindex S&P 500 und im Dow Jones Utility Average gelistet…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1Std",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "4Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -274,8 +239,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.8,
-      "priceEur": 100.08,
+      "reaction": -0.3,
+      "priceEur": 100.63,
       "description": "Hasbro ist ein US-amerikanischer Spielwarenhersteller mit Sitz in Pawtucket, Rhode Island in den USA. Die Firmenbezeichnung setzt sich als Akronym zusammen aus den Namen…",
       "politician": null,
       "track": null,
@@ -285,12 +250,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1T",
+          "age": "2T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "13Std"
         },
         "predict": {
           "active": false
@@ -309,9 +274,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 92.84,
-      "description": null,
+      "reaction": -0.8,
+      "priceEur": 92.06,
+      "description": "eBay ist ein US-amerikanisches Unternehmen, das einen der größten Online-Marktplätze betreibt. Es wurde am 3. September 1995 von Pierre Omidyar im kalifornischen San José unter…",
       "politician": null,
       "track": null,
       "sig": {
@@ -325,7 +290,7 @@
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "9Std"
         },
         "predict": {
           "active": false
@@ -344,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.1,
-      "priceEur": 137.66,
+      "reaction": -0.5,
+      "priceEur": 137.08,
       "description": "EOG Resources ist ein Unternehmen aus den Vereinigten Staaten mit Sitz in Houston, Texas. EOG stand ursprünglich für Enron Oil & Gas. Das Unternehmen ist im Aktienindex S&P 500…",
       "politician": null,
       "track": null,
@@ -355,12 +320,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1Std",
+          "age": "1T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "4Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -382,8 +347,8 @@
       "market": "us",
       "score": 2,
       "reaction": 0.6,
-      "priceEur": 397.08,
-      "description": null,
+      "priceEur": 397.01,
+      "description": "Axon Enterprise, Inc. ist unter anderem der Hersteller der Elektroschockpistole Taser, sowie auch von sogenannten Bodycams unter dem Markennamen Axon. Das Unternehmen hat seinen…",
       "politician": null,
       "track": null,
       "sig": {
@@ -392,12 +357,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1T",
+          "age": "2T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "10Std"
         },
         "predict": {
           "active": false
@@ -418,8 +383,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.3,
-      "priceEur": 463.54,
+      "reaction": 0.0,
+      "priceEur": 464.96,
       "description": "AppLovin ist ein 2012 von Adam Foroughi, Andrew Karam und John Krystynak gegründetes Unternehmen mit Sitz in Palo Alto in Kalifornien. Das Unternehmen bietet Entwicklern…",
       "politician": null,
       "track": null,
@@ -429,12 +394,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1T",
+          "age": "2T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "18Std"
         },
         "predict": {
           "active": false
@@ -453,9 +418,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.1,
+      "reaction": -0.2,
       "priceEur": 94.89,
-      "description": null,
+      "description": "Die Stanley Black & Decker Corporation ist ein börsennotiertes US-amerikanisches Unternehmen mit Sitz in New Britain im US-Bundesstaat Connecticut. Das Unternehmen Stanley Works…",
       "politician": null,
       "track": null,
       "sig": {
@@ -464,12 +429,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1T",
+          "age": "2T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "14Std"
         },
         "predict": {
           "active": false
@@ -488,9 +453,44 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 11.82,
+      "reaction": -0.3,
+      "priceEur": 11.79,
       "description": "Die Ford Motor Company mit Sitz im US-amerikanischen Dearborn ist der nach Volkswagen, Toyota, General Motors, Hyundai und Stellantis sechstgrößte Kraftfahrzeughersteller…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "2T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "6Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Discretionary",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "AFL",
+      "name": "Aflac",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 107.95,
+      "description": "Aflac Incorporated ist ein US-amerikanisches Versicherungsunternehmen mit Sitz in Columbus, Georgia. Aflac ist im S&P 500 gelistet und hat einen Börsenwert von 24 Milliarden…",
       "politician": null,
       "track": null,
       "sig": {
@@ -513,19 +513,19 @@
           "active": false
         }
       },
-      "topic": "Consumer Discretionary",
+      "topic": "Financials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "P",
-      "name": "Everpure",
+      "tk": "HSY",
+      "name": "Hershey Company (The)",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 129.78,
-      "description": "Everpure, Inc. is an American publicly traded technology company headquartered in Santa Clara, California, United States. While the company originally focused on developing…",
+      "priceEur": 161.08,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -538,7 +538,43 @@
           "src": "SEC"
         },
         "macro": {
+          "active": true,
+          "age": "9Std"
+        },
+        "predict": {
           "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Staples",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "ADI",
+      "name": "Analog Devices",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 339.59,
+      "description": "Analog Devices Inc. ist ein US-amerikanischer Halbleiterhersteller mit Hauptsitz in Norwood bei Boston, Massachusetts. Das Unternehmen betreibt weltweit Niederlassungen.…",
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "18Std"
         },
         "predict": {
           "active": false
@@ -549,41 +585,7 @@
       },
       "topic": "Information Technology",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
-    },
-    {
-      "tk": "DOV",
-      "name": "Dover Corporation",
-      "broker": true,
-      "market": "us",
-      "score": 1,
-      "reaction": null,
-      "priceEur": 182.48,
-      "description": "Die Dover Corporation ist ein US-amerikanisches Industriegüterunternehmen.",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "1T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Industrials",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
@@ -591,8 +593,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -0.5,
-      "priceEur": 79.55,
+      "reaction": -0.3,
+      "priceEur": 79.71,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -605,7 +607,7 @@
         },
         "macro": {
           "active": true,
-          "age": "9Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -624,8 +626,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": 0.5,
-      "priceEur": 25.23,
+      "reaction": 0.6,
+      "priceEur": 25.25,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -638,7 +640,7 @@
         },
         "macro": {
           "active": true,
-          "age": "16Std"
+          "age": "1T"
         },
         "predict": {
           "active": false
@@ -656,9 +658,9 @@
       "name": "PDD Holdings (Pinduoduo)",
       "broker": true,
       "market": "cn",
-      "score": 0,
-      "reaction": 4.5,
-      "priceEur": 84.27,
+      "score": 1,
+      "reaction": 4.4,
+      "priceEur": 84.17,
       "description": null,
       "politician": null,
       "track": null,
@@ -670,7 +672,8 @@
           "active": false
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "5Std"
         },
         "predict": {
           "active": false
@@ -681,7 +684,7 @@
       },
       "topic": "Consumer Discretionary",
       "ethics": [],
-      "why": "Insider-Filing vorhanden, aber (noch) keine weiteren Signale."
+      "why": "Live-Signal: erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BIDU",
@@ -690,8 +693,8 @@
       "market": "cn",
       "score": 2,
       "reaction": -1.8,
-      "priceEur": 58.86,
-      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
+      "priceEur": 58.85,
+      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
       "politician": null,
       "track": null,
       "sig": {
@@ -703,7 +706,7 @@
         },
         "macro": {
           "active": true,
-          "age": "21Std"
+          "age": "1T"
         },
         "predict": {
           "active": true
@@ -722,7 +725,7 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -4.9,
+      "reaction": -4.7,
       "priceEur": 2.46,
       "description": null,
       "politician": null,
@@ -736,7 +739,7 @@
         },
         "macro": {
           "active": true,
-          "age": "12Std"
+          "age": "14Std"
         },
         "predict": {
           "active": false
@@ -755,8 +758,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": 2.5,
-      "priceEur": 11.47,
+      "reaction": 2.2,
+      "priceEur": 11.43,
       "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
       "politician": null,
       "track": null,
@@ -766,12 +769,12 @@
         },
         "insider": {
           "active": true,
-          "age": "1T",
+          "age": "2T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "7Std"
+          "age": "16Std"
         },
         "predict": {
           "active": false
@@ -790,8 +793,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.3,
-      "priceEur": 40.15,
+      "reaction": -1.1,
+      "priceEur": 40.23,
       "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
@@ -822,8 +825,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 1.8,
-      "priceEur": 103.51,
+      "reaction": 1.9,
+      "priceEur": 103.67,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
