@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-28T12:04:40.324873+00:00",
+  "generated_at": "2026-12-28T12:34:50.971372+00:00",
   "newsTopics": [
     {
-      "topic": "Fed-Zinspolitik",
-      "vol": 2,
-      "pct": 100
-    },
-    {
-      "topic": "Cybersecurity",
-      "vol": 1,
-      "pct": 50
-    },
-    {
       "topic": "Zölle / Handelskonflikt",
+      "vol": 0,
+      "pct": 0
+    },
+    {
+      "topic": "Fed-Zinspolitik",
       "vol": 0,
       "pct": 0
     },
@@ -55,6 +50,11 @@
       "topic": "Krypto-Regulierung",
       "vol": 0,
       "pct": 0
+    },
+    {
+      "topic": "Cybersecurity",
+      "vol": 0,
+      "pct": 0
     }
   ],
   "tickers": [
@@ -80,7 +80,7 @@
         },
         "macro": {
           "active": true,
-          "age": "4Std"
+          "age": "1Std"
         },
         "predict": {
           "active": false
@@ -115,7 +115,7 @@
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "1Std"
         },
         "predict": {
           "active": true
@@ -150,7 +150,7 @@
         },
         "macro": {
           "active": true,
-          "age": "9Std"
+          "age": "1Std"
         },
         "predict": {
           "active": true
@@ -255,7 +255,7 @@
         },
         "macro": {
           "active": true,
-          "age": "1T"
+          "age": "2T"
         },
         "predict": {
           "active": false
@@ -276,7 +276,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 320.12,
-      "description": "Verisign, Inc. is an American company based in Reston, Virginia, that operates a diverse array of network infrastructure, including two of the Internet's thirteen root…",
+      "description": "Verisign ist ein US-amerikanisches Unternehmen mit Sitz in Reston, Virginia.",
       "politician": null,
       "track": null,
       "sig": {
@@ -324,7 +324,7 @@
         },
         "macro": {
           "active": true,
-          "age": "17Std"
+          "age": "2Std"
         },
         "predict": {
           "active": false
@@ -415,7 +415,7 @@
       "score": 2,
       "reaction": 0.0,
       "priceEur": 88.25,
-      "description": "Southern Company ist ein US-amerikanisches Energieunternehmen mit Sitz in Atlanta, Georgia. Das Unternehmen ist im Aktienindex S&P 500 und im Dow Jones Utility Average gelistet…",
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -463,7 +463,7 @@
         },
         "macro": {
           "active": true,
-          "age": "4Std"
+          "age": "1Std"
         },
         "predict": {
           "active": false
@@ -477,14 +477,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "GILD",
-      "name": "Gilead Sciences",
+      "tk": "EMR",
+      "name": "Emerson Electric",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 152.72,
-      "description": null,
+      "priceEur": 153.71,
+      "description": "Emerson Electric Co., commonly known as Emerson, is an American multinational corporation headquartered in St. Louis, Missouri. The Fortune 500 company manufactures and delivers a…",
       "politician": null,
       "track": null,
       "sig": {
@@ -506,19 +506,19 @@
           "active": false
         }
       },
-      "topic": "Health Care",
+      "topic": "Industrials",
       "ethics": [],
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "INTU",
-      "name": "Intuit",
+      "tk": "SNPS",
+      "name": "Synopsys",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 265.93,
-      "description": null,
+      "priceEur": 398.07,
+      "description": "Synopsys Inc. ist ein Technologie-Unternehmen in den Bereichen Halbleiter-Design-Software (EDA), IP-Core, Design-for-Manufacturing und Verifikation.",
       "politician": null,
       "track": null,
       "sig": {
@@ -545,14 +545,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "ALL",
-      "name": "Allstate",
+      "tk": "CRM",
+      "name": "Salesforce",
       "broker": true,
       "market": "us",
-      "score": 1,
+      "score": 2,
       "reaction": null,
-      "priceEur": 247.1,
-      "description": "Allstate steht für:Allstate (Automarke), Automarke des Versandhändlers Sears Allstate (Unternehmen), Versicherungsunternehmen aus Northbrook, Illinois Allstate 400 at the…",
+      "priceEur": 146.49,
+      "description": "Salesforce, Inc. ist ein amerikanisches Unternehmen für Unternehmenssoftware mit Sitz in San Francisco (USA). Bekannt ist das Unternehmen vor allem für Software im Bereich…",
       "politician": null,
       "track": null,
       "sig": {
@@ -565,7 +565,8 @@
           "src": "SEC"
         },
         "macro": {
-          "active": false
+          "active": true,
+          "age": "16Std"
         },
         "predict": {
           "active": false
@@ -574,9 +575,9 @@
           "active": false
         }
       },
-      "topic": "Financials",
+      "topic": "Information Technology",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
       "tk": "BABA",
