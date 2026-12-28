@@ -1,20 +1,25 @@
 {
-  "generated_at": "2026-12-28T15:34:43.851849+00:00",
+  "generated_at": "2026-12-28T16:04:33.909969+00:00",
   "newsTopics": [
+    {
+      "topic": "Energie / Öl & Gas",
+      "vol": 2,
+      "pct": 100
+    },
     {
       "topic": "Zölle / Handelskonflikt",
       "vol": 1,
-      "pct": 100
+      "pct": 50
     },
     {
       "topic": "Fed-Zinspolitik",
       "vol": 1,
-      "pct": 100
+      "pct": 50
     },
     {
       "topic": "Cybersecurity",
       "vol": 1,
-      "pct": 100
+      "pct": 50
     },
     {
       "topic": "Edelmetalle / Goldminen",
@@ -33,11 +38,6 @@
     },
     {
       "topic": "Halbleiter / Chips",
-      "vol": 0,
-      "pct": 0
-    },
-    {
-      "topic": "Energie / Öl & Gas",
       "vol": 0,
       "pct": 0
     },
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -0.2,
-      "priceEur": 372.43,
+      "reaction": -0.4,
+      "priceEur": 371.63,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -99,9 +99,9 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -1.1,
-      "priceEur": 682.67,
-      "description": "Meta Platforms, Inc. ist ein börsennotierter US-amerikanischer Technologiekonzern mit Schwerpunkt auf sozialen Netzwerken, Extended-Reality-Produkten und Künstlicher Intelligenz.…",
+      "reaction": -1.5,
+      "priceEur": 679.57,
+      "description": "Meta Platforms, Inc., headquartered in Menlo Park, California, is an American multinational technology company and is one of the Big Tech companies. Meta owns and operates several…",
       "politician": null,
       "track": null,
       "sig": {
@@ -129,49 +129,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "COST",
-      "name": "Costco",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.1,
-      "priceEur": 986.56,
-      "description": "Die Costco Wholesale Corporation ist eine US-amerikanische Warenhauskette für zahlende Mitglieder mit Hauptsitz in Issaquah bei Seattle, Bundesstaat Washington. Das Unternehmen…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "3Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Staples",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "BX",
       "name": "Blackstone Inc.",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.2,
-      "priceEur": 108.08,
-      "description": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and…",
+      "reaction": -0.3,
+      "priceEur": 107.98,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -204,9 +169,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 320.59,
-      "description": "Verisign ist ein US-amerikanisches Unternehmen mit Sitz in Reston, Virginia.",
+      "reaction": -0.1,
+      "priceEur": 320.35,
+      "description": "Verisign, Inc. is an American company based in Reston, Virginia, that operates a diverse array of network infrastructure, including two of the Internet's thirteen root…",
       "politician": null,
       "track": null,
       "sig": {
@@ -238,9 +203,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -3.4,
-      "priceEur": 334.62,
-      "description": "Dell Technologies Inc. ist ein US-amerikanischer Hersteller von Computern und Speichersystemen. Das Unternehmen hat seinen Hauptsitz in Round Rock, Texas.",
+      "reaction": -4.7,
+      "priceEur": 330.13,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -273,8 +238,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.2,
-      "priceEur": 44.95,
+      "reaction": 0.0,
+      "priceEur": 45.04,
       "description": null,
       "politician": null,
       "track": null,
@@ -308,8 +273,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.6,
-      "priceEur": 218.45,
+      "reaction": -0.5,
+      "priceEur": 218.59,
       "description": "Arista Networks ist ein US-amerikanischer Netzwerktechnik-Hersteller. Er wurde 2004 durch Andreas von Bechtolsheim und David Cheriton gegründet und ging 2014 an die NYSE. Die…",
       "politician": null,
       "track": null,
@@ -342,9 +307,9 @@
       "name": "Southern Company",
       "broker": true,
       "market": "us",
-      "score": 2,
-      "reaction": 0.3,
-      "priceEur": 88.7,
+      "score": 1,
+      "reaction": 0.5,
+      "priceEur": 88.81,
       "description": "Southern Company ist ein US-amerikanisches Energieunternehmen mit Sitz in Atlanta, Georgia. Das Unternehmen ist im Aktienindex S&P 500 und im Dow Jones Utility Average gelistet…",
       "politician": null,
       "track": null,
@@ -361,7 +326,7 @@
           "active": false
         },
         "predict": {
-          "active": true
+          "active": false
         },
         "buzz": {
           "active": false
@@ -369,7 +334,7 @@
       },
       "topic": "Utilities",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + aktiver Prediction-Market-Bezug."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
       "tk": "AAPL",
@@ -377,9 +342,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.6,
-      "priceEur": 321.96,
-      "description": "Apple Inc. [ˈæpəlˌɪŋk] ist ein US-amerikanischer Hard- und Softwareentwickler und ein Technologieunternehmen, das Computer, Smartphones, Tablets und Unterhaltungselektronik sowie…",
+      "reaction": -0.5,
+      "priceEur": 322.04,
+      "description": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, known for consumer electronics, software, and online services. Founded in 1976…",
       "politician": null,
       "track": null,
       "sig": {
@@ -412,9 +377,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.8,
-      "priceEur": 145.51,
-      "description": "Salesforce, Inc. ist ein amerikanisches Unternehmen für Unternehmenssoftware mit Sitz in San Francisco (USA). Bekannt ist das Unternehmen vor allem für Software im Bereich…",
+      "reaction": -1.5,
+      "priceEur": 144.57,
+      "description": "Salesforce, Inc. is an American software company headquartered in San Francisco, California; the company develops customer relationship management (CRM) software, which it sells…",
       "politician": null,
       "track": null,
       "sig": {
@@ -447,8 +412,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 87.21,
+      "reaction": -0.3,
+      "priceEur": 86.95,
       "description": null,
       "politician": null,
       "track": null,
@@ -482,9 +447,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": null,
-      "priceEur": 696.37,
-      "description": "Micron Technology Inc. ist ein US-amerikanischer Hersteller von Speicherelementen für Computer mit Hauptsitz in Boise, Idaho, USA. Das Unternehmen belegte 2024 Platz 6 der größten…",
+      "reaction": -0.7,
+      "priceEur": 691.81,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -512,14 +477,82 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "WTW",
-      "name": "Willis Towers Watson",
+      "tk": "CDW",
+      "name": "CDW Corporation",
       "broker": true,
       "market": "us",
       "score": 1,
       "reaction": null,
-      "priceEur": 335.49,
+      "priceEur": 175.41,
       "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "5T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
+      "tk": "EBAY",
+      "name": "eBay Inc.",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 91.65,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "5T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Consumer Discretionary",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
+      "tk": "ALL",
+      "name": "Allstate",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 248.12,
+      "description": "Allstate steht für:Allstate (Automarke), Automarke des Versandhändlers Sears Allstate (Unternehmen), Versicherungsunternehmen aus Northbrook, Illinois Allstate 400 at the…",
       "politician": null,
       "track": null,
       "sig": {
@@ -546,47 +579,13 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
-      "tk": "HSY",
-      "name": "Hershey Company (The)",
-      "broker": true,
-      "market": "us",
-      "score": 1,
-      "reaction": null,
-      "priceEur": 167.21,
-      "description": null,
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Consumer Staples",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
-    },
-    {
       "tk": "BABA",
       "name": "Alibaba Group Holding",
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -2.4,
-      "priceEur": 77.94,
+      "reaction": -2.5,
+      "priceEur": 77.92,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -618,8 +617,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": 0.7,
-      "priceEur": 25.77,
+      "reaction": 0.8,
+      "priceEur": 25.79,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -650,8 +649,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.3,
-      "priceEur": 83.29,
+      "reaction": -1.2,
+      "priceEur": 83.39,
       "description": null,
       "politician": null,
       "track": null,
@@ -683,8 +682,8 @@
       "market": "cn",
       "score": 2,
       "reaction": -3.6,
-      "priceEur": 57.27,
-      "description": "Baidu ist ein chinesisches Unternehmen, das die gleichnamige Websuchmaschine betreibt. Eine Besonderheit ist die Möglichkeit zur Suche nach MP3-Dateien. Laut der Statistik von…",
+      "priceEur": 57.26,
+      "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
       "sig": {
@@ -715,8 +714,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -4.3,
-      "priceEur": 2.38,
+      "reaction": -3.9,
+      "priceEur": 2.39,
       "description": null,
       "politician": null,
       "track": null,
@@ -729,7 +728,7 @@
         },
         "macro": {
           "active": true,
-          "age": "14Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -748,9 +747,9 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -3.2,
-      "priceEur": 11.3,
-      "description": null,
+      "reaction": -3.4,
+      "priceEur": 11.27,
+      "description": "Li Auto Inc. is a Chinese electric vehicle manufacturer headquartered in Beijing, with manufacturing facilities in Changzhou. Founded by Li Xiang in 2015, the company is best…",
       "politician": null,
       "track": null,
       "sig": {
@@ -782,9 +781,9 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.1,
-      "priceEur": 40.01,
-      "description": null,
+      "reaction": -1.0,
+      "priceEur": 40.05,
+      "description": "Trip.com Group Limited is a multinational travel agency headquartered in Shanghai, China. It was the largest online travel service in the world in 2017.",
       "politician": null,
       "track": null,
       "sig": {
@@ -815,7 +814,7 @@
       "market": "cn",
       "score": 0,
       "reaction": -0.9,
-      "priceEur": 104.5,
+      "priceEur": 104.49,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
