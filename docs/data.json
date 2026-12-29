@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-28T19:38:46.101680+00:00",
+  "generated_at": "2026-12-29T06:04:35.993704+00:00",
   "newsTopics": [
     {
-      "topic": "Energie / Öl & Gas",
-      "vol": 2,
+      "topic": "Cybersecurity",
+      "vol": 4,
       "pct": 100
+    },
+    {
+      "topic": "Energie / Öl & Gas",
+      "vol": 3,
+      "pct": 75
     },
     {
       "topic": "Zölle / Handelskonflikt",
       "vol": 1,
-      "pct": 50
+      "pct": 25
     },
     {
       "topic": "Fed-Zinspolitik",
       "vol": 1,
-      "pct": 50
+      "pct": 25
     },
     {
       "topic": "Halbleiter / Chips",
       "vol": 1,
-      "pct": 50
-    },
-    {
-      "topic": "Cybersecurity",
-      "vol": 1,
-      "pct": 50
+      "pct": 25
     },
     {
       "topic": "Edelmetalle / Goldminen",
@@ -64,8 +64,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": 0.7,
-      "priceEur": 375.64,
+      "reaction": 1.4,
+      "priceEur": 378.49,
       "description": "Broadcom war ein US-amerikanischer Anbieter integrierter Schaltkreise (ICs) für Netzwerkanwendungen, vor allem Netzwerkkarten.",
       "politician": null,
       "track": null,
@@ -75,12 +75,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": true
@@ -99,8 +99,8 @@
       "broker": true,
       "market": "us",
       "score": 3,
-      "reaction": -0.9,
-      "priceEur": 683.96,
+      "reaction": -1.1,
+      "priceEur": 682.88,
       "description": "Meta Platforms, Inc. ist ein börsennotierter US-amerikanischer Technologiekonzern mit Schwerpunkt auf sozialen Netzwerken, Extended-Reality-Produkten und Künstlicher Intelligenz.…",
       "politician": null,
       "track": null,
@@ -110,12 +110,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "7Std"
         },
         "predict": {
           "active": true
@@ -129,49 +129,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
     },
     {
-      "tk": "ANET",
-      "name": "Arista Networks",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": 0.2,
-      "priceEur": 220.15,
-      "description": "Arista Networks ist ein US-amerikanischer Netzwerktechnik-Hersteller. Er wurde 2004 durch Andreas von Bechtolsheim und David Cheriton gegründet und ging 2014 an die NYSE. Die…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "3Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
       "tk": "AAPL",
       "name": "Apple Inc.",
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.3,
-      "priceEur": 322.72,
-      "description": "Apple Inc. [ˈæpəlˌɪŋk] ist ein US-amerikanischer Hard- und Softwareentwickler und ein Technologieunternehmen, das Computer, Smartphones, Tablets und Unterhaltungselektronik sowie…",
+      "reaction": -0.6,
+      "priceEur": 321.96,
+      "description": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, known for consumer electronics, software, and online services. Founded in 1976…",
       "politician": null,
       "track": null,
       "sig": {
@@ -180,12 +145,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "4Std"
         },
         "predict": {
           "active": false
@@ -204,9 +169,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -1.1,
-      "priceEur": 145.18,
-      "description": "Salesforce, Inc. ist ein amerikanisches Unternehmen für Unternehmenssoftware mit Sitz in San Francisco (USA). Bekannt ist das Unternehmen vor allem für Software im Bereich…",
+      "reaction": -0.4,
+      "priceEur": 146.14,
+      "description": "Salesforce, Inc. is an American software company headquartered in San Francisco, California; the company develops customer relationship management (CRM) software, which it sells…",
       "politician": null,
       "track": null,
       "sig": {
@@ -215,12 +180,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "5Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -239,9 +204,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.5,
-      "priceEur": 86.78,
-      "description": "Ventas may refer to:Ventas (company), a real estate investment trust (REIT), invests primarily in real estate serving the United States healthcare industry Ventas (Madrid), a ward…",
+      "reaction": -0.8,
+      "priceEur": 86.55,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -250,12 +215,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "12Std"
+          "age": "22Std"
         },
         "predict": {
           "active": false
@@ -274,9 +239,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.0,
-      "priceEur": 696.65,
-      "description": "Micron Technology Inc. ist ein US-amerikanischer Hersteller von Speicherelementen für Computer mit Hauptsitz in Boise, Idaho, USA. Das Unternehmen belegte 2024 Platz 6 der größten…",
+      "reaction": 0.4,
+      "priceEur": 698.94,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -285,12 +250,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "2Std"
+          "age": "3Std"
         },
         "predict": {
           "active": false
@@ -309,9 +274,9 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.2,
-      "priceEur": 247.58,
-      "description": "Allstate steht für:Allstate (Automarke), Automarke des Versandhändlers Sears Allstate (Unternehmen), Versicherungsunternehmen aus Northbrook, Illinois Allstate 400 at the…",
+      "reaction": -0.4,
+      "priceEur": 247.02,
+      "description": "The Allstate Corporation is an American insurance company, headquartered in Glenview, Illinois since 2022. Founded in 1931 as part of Sears, Roebuck and Co., it was spun off in…",
       "politician": null,
       "track": null,
       "sig": {
@@ -320,12 +285,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "5Std"
+          "age": "15Std"
         },
         "predict": {
           "active": false
@@ -344,8 +309,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": -0.0,
-      "priceEur": 988.77,
+      "reaction": -0.3,
+      "priceEur": 986.3,
       "description": "Die Costco Wholesale Corporation ist eine US-amerikanische Warenhauskette für zahlende Mitglieder mit Hauptsitz in Issaquah bei Seattle, Bundesstaat Washington. Das Unternehmen…",
       "politician": null,
       "track": null,
@@ -355,12 +320,12 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
           "active": true,
-          "age": "3Std"
+          "age": "11Std"
         },
         "predict": {
           "active": false
@@ -378,9 +343,9 @@
       "name": "Blackstone Inc.",
       "broker": true,
       "market": "us",
-      "score": 2,
-      "reaction": 0.2,
-      "priceEur": 108.32,
+      "score": 1,
+      "reaction": -0.1,
+      "priceEur": 107.94,
       "description": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and…",
       "politician": null,
       "track": null,
@@ -390,12 +355,11 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
-          "active": true,
-          "age": "6Std"
+          "active": false
         },
         "predict": {
           "active": false
@@ -406,7 +370,7 @@
       },
       "topic": "Financials",
       "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
       "tk": "CCL",
@@ -415,7 +379,7 @@
       "market": "us",
       "score": 2,
       "reaction": 0.2,
-      "priceEur": 28.03,
+      "priceEur": 28.02,
       "description": "Die US-amerikanische Carnival Corporation ist das größte Kreuzfahrtunternehmen der Welt. Unter seinen Marken AIDA Cruises, Carnival Cruise Line, Costa Crociere, Cunard Line,…",
       "politician": null,
       "track": null,
@@ -425,7 +389,7 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
@@ -449,43 +413,8 @@
       "broker": true,
       "market": "us",
       "score": 2,
-      "reaction": 0.1,
-      "priceEur": 393.59,
-      "description": "Synopsys, Inc. is an American multinational electronic design automation (EDA) company headquartered in Sunnyvale, California, that focuses on design and verification of silicon…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": true,
-          "age": "2Std"
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Information Technology",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
-    },
-    {
-      "tk": "AFL",
-      "name": "Aflac",
-      "broker": true,
-      "market": "us",
-      "score": 1,
-      "reaction": null,
-      "priceEur": 109.8,
+      "reaction": 0.2,
+      "priceEur": 393.77,
       "description": null,
       "politician": null,
       "track": null,
@@ -495,41 +424,7 @@
         },
         "insider": {
           "active": true,
-          "age": "1Std",
-          "src": "SEC"
-        },
-        "macro": {
-          "active": false
-        },
-        "predict": {
-          "active": false
-        },
-        "buzz": {
-          "active": false
-        }
-      },
-      "topic": "Financials",
-      "ethics": [],
-      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
-    },
-    {
-      "tk": "INTU",
-      "name": "Intuit",
-      "broker": true,
-      "market": "us",
-      "score": 2,
-      "reaction": null,
-      "priceEur": 263.22,
-      "description": "Intuit Inc. ist ein US-amerikanischer Hersteller von Standardanwendungssoftware aus Kalifornien mit rund 9.400 Mitarbeitern weltweit und einem Umsatz von ca. 6,7 Milliarden…",
-      "politician": null,
-      "track": null,
-      "sig": {
-        "congress": {
-          "active": false
-        },
-        "insider": {
-          "active": true,
-          "age": "5T",
+          "age": "6T",
           "src": "SEC"
         },
         "macro": {
@@ -548,14 +443,14 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
     },
     {
-      "tk": "ADI",
-      "name": "Analog Devices",
+      "tk": "INTU",
+      "name": "Intuit",
       "broker": true,
       "market": "us",
       "score": 1,
-      "reaction": null,
-      "priceEur": 337.47,
-      "description": "Analog Devices Inc. ist ein US-amerikanischer Halbleiterhersteller mit Hauptsitz in Norwood bei Boston, Massachusetts. Das Unternehmen betreibt weltweit Niederlassungen.…",
+      "reaction": -0.4,
+      "priceEur": 262.17,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -564,7 +459,7 @@
         },
         "insider": {
           "active": true,
-          "age": "5T",
+          "age": "1T",
           "src": "SEC"
         },
         "macro": {
@@ -582,13 +477,117 @@
       "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
     },
     {
+      "tk": "CAT",
+      "name": "Caterpillar Inc.",
+      "broker": true,
+      "market": "us",
+      "score": 2,
+      "reaction": null,
+      "priceEur": 549.13,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "12Std"
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Industrials",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit."
+    },
+    {
+      "tk": "NVDA",
+      "name": "Nvidia",
+      "broker": true,
+      "market": "us",
+      "score": 3,
+      "reaction": null,
+      "priceEur": 132.86,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": true,
+          "age": "2Std"
+        },
+        "predict": {
+          "active": true
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Information Technology",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing + erhöhte Nachrichtenaufmerksamkeit + aktiver Prediction-Market-Bezug."
+    },
+    {
+      "tk": "PGR",
+      "name": "Progressive Corporation",
+      "broker": true,
+      "market": "us",
+      "score": 1,
+      "reaction": null,
+      "priceEur": 216.45,
+      "description": null,
+      "politician": null,
+      "track": null,
+      "sig": {
+        "congress": {
+          "active": false
+        },
+        "insider": {
+          "active": true,
+          "age": "1T",
+          "src": "SEC"
+        },
+        "macro": {
+          "active": false
+        },
+        "predict": {
+          "active": false
+        },
+        "buzz": {
+          "active": false
+        }
+      },
+      "topic": "Financials",
+      "ethics": [],
+      "why": "Live-Signal: aktuelles SEC-Form-4-Insider-Filing."
+    },
+    {
       "tk": "BABA",
       "name": "Alibaba Group Holding",
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -2.2,
-      "priceEur": 78.13,
+      "reaction": -2.4,
+      "priceEur": 77.98,
       "description": "Alibaba Group Holding Limited, branded as Alibaba, is a Chinese multinational technology company specializing in e-commerce, retail, Internet, and technology. Founded on 28 June…",
       "politician": null,
       "track": null,
@@ -601,7 +600,7 @@
         },
         "macro": {
           "active": true,
-          "age": "11Std"
+          "age": "6Std"
         },
         "predict": {
           "active": true
@@ -621,7 +620,7 @@
       "market": "cn",
       "score": 0,
       "reaction": 0.4,
-      "priceEur": 25.69,
+      "priceEur": 25.68,
       "description": "JD.com Inc. ist ein chinesisches Internetunternehmen, das die gleichnamige Online-Handelsplattform JD.com betreibt. Es wurde 1998 als JD Multimedia von Richard Liu gegründet und…",
       "politician": null,
       "track": null,
@@ -652,8 +651,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.2,
-      "priceEur": 83.42,
+      "reaction": -0.9,
+      "priceEur": 83.67,
       "description": null,
       "politician": null,
       "track": null,
@@ -684,8 +683,8 @@
       "broker": true,
       "market": "cn",
       "score": 2,
-      "reaction": -3.9,
-      "priceEur": 57.08,
+      "reaction": -4.0,
+      "priceEur": 57.04,
       "description": "Baidu, Inc. is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's search engine market…",
       "politician": null,
       "track": null,
@@ -698,7 +697,7 @@
         },
         "macro": {
           "active": true,
-          "age": "14Std"
+          "age": "1T"
         },
         "predict": {
           "active": true
@@ -717,8 +716,8 @@
       "broker": true,
       "market": "cn",
       "score": 1,
-      "reaction": -5.1,
-      "priceEur": 2.36,
+      "reaction": -4.5,
+      "priceEur": 2.38,
       "description": null,
       "politician": null,
       "track": null,
@@ -731,7 +730,7 @@
         },
         "macro": {
           "active": true,
-          "age": "18Std"
+          "age": "10Std"
         },
         "predict": {
           "active": false
@@ -751,8 +750,8 @@
       "market": "cn",
       "score": 1,
       "reaction": -3.5,
-      "priceEur": 11.26,
-      "description": "Li Auto, auch bekannt als Li Xiang, ist ein chinesischer Hersteller von Kraftfahrzeugen mit alternativer Antriebstechnik. Li Auto verfügt über Anlagen und Stätten in den Bereichen…",
+      "priceEur": 11.27,
+      "description": null,
       "politician": null,
       "track": null,
       "sig": {
@@ -761,7 +760,7 @@
         },
         "insider": {
           "active": true,
-          "age": "6T",
+          "age": "7T",
           "src": "SEC"
         },
         "macro": {
@@ -784,8 +783,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.0,
-      "priceEur": 40.05,
+      "reaction": -1.1,
+      "priceEur": 40.0,
       "description": "Trip.com Group Limited, früher Ctrip.com International, ist ein chinesisches Unternehmen, welches Reisedienstleistungen, die Reservierung von Unterkünften,…",
       "politician": null,
       "track": null,
@@ -816,8 +815,8 @@
       "broker": true,
       "market": "cn",
       "score": 0,
-      "reaction": -1.2,
-      "priceEur": 104.12,
+      "reaction": -1.4,
+      "priceEur": 103.96,
       "description": "NetEase, Inc., ist eines der führenden chinesischen Internettechnologieunternehmen.",
       "politician": null,
       "track": null,
