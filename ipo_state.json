@@ -1464,13 +1464,14 @@
   }
  },
  "errors": {
+  "de": "https://news.google.com/rss/search?q=%22Intention+to+Float%22+B%C3%B6r: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Intention+to+Float%22+B%C3%B6rsengang+when%3A3d&hl=de&gl=DE&ceid=DE:de",
   "nasdaq": "Nasdaq: Antwort ohne einen einzigen Eintrag"
  },
  "fails": {
   "db": 0,
-  "de": 0,
+  "de": 1,
   "edgar": 0,
-  "nasdaq": 2
+  "nasdaq": 3
  },
  "init": {
   "db": true,
@@ -2661,6 +2662,6 @@
   "db": false,
   "de": false,
   "edgar": false,
-  "nasdaq": false
+  "nasdaq": true
  }
 }
